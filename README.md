@@ -30,7 +30,7 @@ Server ini hanya berjalan di komputer sendiri dan mendukung permintaan HTTP Rang
 | 1 | Company Profile Optimal, [CBT Klinik UKOM](https://cbt.klinikukom.id/), [CBT Optimal](https://www.cbtoptimal.com/) |
 | 2 | [Presensi Webinar Klinik UKOM](https://cbt.klinikukom.id/sertifikat/d/keperawatan), LMS Optimal, Absensi Webinar Optimal |
 | 3 | Optimal Penerbit, [Nuansa Fajar Cemerlang](https://nuansafajarcemerlang.com/) |
-| 4 | [Tickitz Cinema](https://tickitz-cinema-react.vercel.app/), [Wazwez di GitHub](https://github.com/Anggiprayoga28/Koda-B4-HTML) |
+| 4 | [Tickitz Cinema](https://tickitz-cinema-react.vercel.app/), [Wazwez](https://koda-b4-html.vercel.app/) ([kode sumber](https://github.com/Anggiprayoga28/Koda-B4-HTML)) |
 
 Untuk aplikasi yang memiliki folder frontend dan backend, keduanya ditampilkan sebagai satu proyek. Gambar aplikasi menggunakan antarmuka lokal atau halaman publik. Folder kerja perusahaan, data peserta, dan konfigurasi aplikasi tidak disertakan.
 
