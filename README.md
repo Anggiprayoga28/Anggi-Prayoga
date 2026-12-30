@@ -1,5 +1,7 @@
 # Portofolio Anggi Prayoga
 
+[Situs portofolio](https://anggi-prayoga.vercel.app/) · [Unduh CV (PDF)](https://anggi-prayoga.vercel.app/assets/CV-Anggi-Prayoga.pdf)
+
 Buka `index.html` di browser setelah mengekstrak ZIP. Foto, font, animasi, musik, video proyek, dan CV bisa digunakan tanpa internet. Koneksi diperlukan untuk membuka situs proyek, LinkedIn, dan GitHub.
 
 Untuk pratinjau melalui server lokal, jalankan perintah berikut dari folder ini dan buka [halaman awal](http://127.0.0.1:4173/).
@@ -12,7 +14,7 @@ Server ini hanya berjalan di komputer sendiri dan mendukung permintaan HTTP Rang
 
 ## Menjelajahi situs
 
-- Buka **Karier** atau **Pengalaman** untuk melihat [enam pengalaman kerja](http://127.0.0.1:4173/#pengalaman) dan [tiga riwayat pendidikan](http://127.0.0.1:4173/#pendidikan). Klik judul pekerjaan atau tanda tambah untuk membuka rincian. **CV** menyimpan ringkasan satu halaman dalam format PDF.
+- Buka **Karier** atau **Pengalaman** untuk melihat [enam pengalaman kerja](http://127.0.0.1:4173/#pengalaman) dan [tiga riwayat pendidikan](http://127.0.0.1:4173/#pendidikan). Klik judul pekerjaan atau tanda tambah untuk membuka rincian. Tombol **CV** mengunduh CV lengkap enam halaman. Tautan **Portfolio** di header PDF membuka situs ini.
 - Pada posisi **Software Engineer** di PT Optimal Untuk Negeri, pilih **Rincian 7 proyek**. Tab **Dari awal** memuat lima aplikasi, **Tim CBT** memuat pekerjaan di dua platform, dan **Rilis** menjelaskan proses pengujian serta deployment. Gunakan tombol ← dan → saat fokus berada di tab. Tautan proyek membuka detail di galeri. Anda juga bisa menyalin alamat tautannya untuk dibuka di tab baru, misalnya [LMS Optimal](http://127.0.0.1:4173/#karya-lms) dan [Optimal Penerbit](http://127.0.0.1:4173/#karya-penerbit).
 - Pilih [Rekomendasi](http://127.0.0.1:4173/#rekomendasi) untuk menelusuri 14 catatan dari LinkedIn. Gunakan panah atau geser ke samping. Pilih **Baca lengkap** untuk membaca tulisan asli beserta penulis dan tanggal.
 - Saat kartu atau jendela rekomendasi aktif, tombol ← dan → berpindah ke catatan lain. Esc menutup jendela dan mengembalikan fokus ke kartu yang terakhir dibaca.
@@ -59,13 +61,13 @@ Kelima rekaman layar menggunakan MP4 H.264 tanpa audio. Sejumlah nomor kontak da
 - LMS Optimal menggunakan `assets/images/lms.png` untuk kartu, detail, daftar, dan tampilan perbesar. Berkas ini menampilkan halaman kursus tanpa nomor ponsel. Saat menggantinya, pastikan gambar aman untuk dibagikan sebelum menyimpannya di repositori.
 - Gambar ada di `assets/images/`. Jika mengganti foto utama, sesuaikan garis potong `#silhouette` di `index.html`.
 - Gaya kertas, tata letak, tampilan ponsel, dan animasi ada di `src/*.css`. Interaksi dan garis penghubung ada di `src/scrapbook.js`.
-- Untuk membuat ulang CV, buka `src/cv.html` di Chrome dan cetak ke PDF ukuran A4 dengan skala 100%, grafik latar aktif, tanpa header atau footer browser. Simpan sebagai `assets/CV-Anggi-Prayoga.pdf`.
+- Untuk memperbarui CV yang diunduh pengunjung, ganti `assets/CV-Anggi-Prayoga.pdf` dengan PDF terbaru. Berkas `src/cv.html` adalah versi ringkas satu halaman untuk dicetak secara terpisah.
 - Setelah mengganti PDF, jalankan `node tools/offline-cv.mjs` untuk memperbarui salinan unduhan lokal.
 - Jalankan `node tools/standalone.mjs` untuk menyatukan situs dan semua aset dalam `Portofolio-Anggi-Prayoga.html` di folder induk. Perintah ini menimpa hasil ekspor sebelumnya.
 
 ## Referensi
 
-Desain mengikuti tema scrapbook dalam [video @ahmdstwan0](https://www.tiktok.com/@ahmdstwan0/video/7724237536440290568). Isi profil dirangkum dari [LinkedIn Anggi Prayoga](https://www.linkedin.com/in/anggi-prayoga/), CV, [portofolio sebelumnya](https://portofolio-anggi-smoky.vercel.app/), dan [GitHub](https://github.com/Anggiprayoga28). Riwayat kerja dan pendidikan mengikuti tangkapan layar profil LinkedIn yang diberikan Anggi. Teks [rekomendasi](https://www.linkedin.com/in/anggi-prayoga/details/recommendations/) mempertahankan bahasa penulis masing-masing. Lihat di LinkedIn mungkin memerlukan login. Tangkapan layar akun tidak disertakan dalam situs.
+Desain mengikuti tema scrapbook dalam [video @ahmdstwan0](https://www.tiktok.com/@ahmdstwan0/video/7724237536440290568). Isi profil dirangkum dari [LinkedIn Anggi Prayoga](https://www.linkedin.com/in/anggi-prayoga/), CV, portofolio sebelumnya, dan [GitHub](https://github.com/Anggiprayoga28). Riwayat kerja dan pendidikan mengikuti tangkapan layar profil LinkedIn yang diberikan Anggi. Teks [rekomendasi](https://www.linkedin.com/in/anggi-prayoga/details/recommendations/) mempertahankan bahasa penulis masing-masing. Lihat di LinkedIn mungkin memerlukan login. Tangkapan layar akun tidak disertakan dalam situs.
 
 Rincian teknis PT Optimal Untuk Negeri bersumber dari rangkuman Anggi. Portal webinar Optimal dan Klinik UKOM dihitung sebagai satu sistem. Angka 1.000 pendaftaran serentak merujuk pada simulasi uji beban. Sistem OBE dan akreditasi LAM-PTKes tercantum di pengalaman dan CV saja.
 
