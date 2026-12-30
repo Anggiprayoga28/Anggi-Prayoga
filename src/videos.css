@@ -1,0 +1,37 @@
+/* This download link remains available when JavaScript is disabled. */
+.project-movie { display:inline-block; margin:1em 0; color:var(--blue); font-weight:700; text-decoration:underline }
+
+/* Keep the recording level and uncropped, including its native controls. */
+.project-detail:has(.project-film) { grid-template-columns:57% 39% }
+.project-film { min-width:0; padding-top:1.45cqw }
+.project-film .pin { top:-1.65cqw; left:48%; pointer-events:none }
+.project-film video {
+  display:block; width:100%; height:auto; aspect-ratio:200/103;
+  background:#12182a; object-fit:contain;
+}
+.project-film video:fullscreen { height:100%; background:black }
+.project-film video:focus-visible { outline:3px solid var(--blue); outline-offset:2px }
+.project-film .caption { white-space:nowrap }
+.project-film .movie-error { margin:.8em .25em 0; color:var(--red); line-height:1.45; font-weight:600 }
+.movie-error a { color:var(--blue); white-space:nowrap; text-decoration:underline }
+.project-detail:has(.project-film) .detail-links:not(:has(.zoom-icon)) .next {
+  padding-inline:2cqw; font-size:2.38cqw;
+}
+@media (min-width:651px) and (orientation:landscape) and (max-height:500px) {
+  .project-detail:has(.project-film) { grid-template-columns:55% 41% }
+}
+@media (max-width:720px) and (orientation:portrait), (max-width:650px) {
+  .project-film { width:112%; padding-top:3.3cqw }
+  .project-film .pin { top:-3.25cqw }
+  .project-detail:has(.project-film) { gap:6.5cqw }
+  .project-detail:has(.project-film) .detail-links:not(:has(.zoom-icon)) .next {
+    padding-inline:4cqw; font-size:5.1cqw;
+  }
+}
+
+@media (max-width:650px) and (orientation:landscape) {
+  .project-film video:not(:fullscreen) {
+    scroll-margin-top:var(--nav-height);
+    max-height:calc(100svh - var(--nav-height) - 10px);
+  }
+}

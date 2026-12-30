@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anggi Prayoga — Fullstack Developer</title>
+  <link rel="icon" href="../assets/anggi.svg">
+  <style>
+    @font-face { font-family:Archivo; src:url("../assets/fonts/archivo-400.woff2"); font-weight:400 }
+    @font-face { font-family:Archivo; src:url("../assets/fonts/archivo-700.woff2"); font-weight:700 }
+    @font-face { font-family:Archivo; src:url("../assets/fonts/archivo-900.woff2"); font-weight:900 }
+    @font-face { font-family:Caveat; src:url("../assets/fonts/caveat-700.woff2"); font-weight:700 }
+    @page { size:A4; margin:0 }
+    * { box-sizing:border-box; margin:0 }
+    html { background:#e9e7e2; color:#1b2032; font:10.85pt/1.39 Archivo,sans-serif }
+    body {
+      margin:0 auto; width:210mm; min-height:297mm; background:white; padding:13.5mm 17.5mm 11mm;
+      print-color-adjust:exact; -webkit-print-color-adjust:exact;
+    }
+    header { display:flex; align-items:center; justify-content:space-between; padding-bottom:5mm; border-bottom:1.8pt solid #203f87 }
+    h1 { font-size:33pt; letter-spacing:-.052em; font-weight:900; line-height:1; color:#182a53 }
+    h1 + p {
+      font:700 19pt/1.08 Caveat,cursive; width:max-content; margin:2mm 0 0 -.9mm; padding:0 1.6mm;
+      rotate:-1.2deg; background:linear-gradient(transparent 54%,#ffe667 54%);
+    }
+    address { text-align:right; font-style:normal; font-size:9.7pt; line-height:1.5 }
+    address a { display:block }
+    a { color:#19428c; text-underline-offset:1.7pt }
+    section { margin-top:3.3mm }
+    h2 { color:#1d4389; font-size:11pt; text-transform:uppercase; letter-spacing:.08em; margin-bottom:1.98mm }
+    h3 { font-size:11.2pt; letter-spacing:-.012em; font-weight:700 }
+    .period { float:right; font-size:9.7pt; color:#38486b; font-weight:400; line-height:1.62 }
+    .lead { font-size:11.4pt; line-height:1.48; margin:4.5mm 0 0 }
+    ul { padding-left:4.8mm; margin:1.2mm 0 0 }
+    li+li { margin-top:.55mm }
+    li::marker { color:#254990 }
+    article+article { margin-top:2.45mm }
+    article p { margin-top:1mm }
+    strong { font-weight:700 }
+    .rows { display:grid; row-gap:.85mm }
+    .rows div { display:flex; justify-content:space-between; gap:1.5mm; align-items:baseline }
+    .rows .period { float:none; line-height:1.3; white-space:nowrap }
+    .skills { display:grid; grid-template-columns:36mm 1fr; row-gap:1mm }
+    .skills dt { font-weight:700 }
+    .works p+p { margin-top:.98mm }
+    section:last-child { border-bottom:.7pt solid #8b99b3; padding-bottom:3.6mm }
+    @media screen { body { box-shadow:0 0 32px #161a2726 } }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Anggi Prayoga</h1>
+      <p>Fullstack Developer</p>
+    </div>
+    <address>
+      Jakarta, Indonesia
+      <a href="mailto:anggiprayoga930@gmail.com">anggiprayoga930@gmail.com</a>
+      <a href="https://www.linkedin.com/in/anggi-prayoga/">linkedin.com/in/anggi-prayoga</a>
+      <a href="https://github.com/Anggiprayoga28">github.com/Anggiprayoga28</a>
+    </address>
+  </header>
+  <p class="lead">Saya mengembangkan aplikasi pendidikan dan penerbitan dengan React dan Go, dari desain antarmuka dan API hingga migrasi basis data dan rilis ke server Linux.</p>
+  <section>
+    <h2>Pengalaman</h2>
+    <article>
+      <span class="period">Jan 2026 – sekarang</span>
+      <h3>Software Engineer · PT Optimal Untuk Negeri</h3>
+      <ul>
+        <li>Membangun lima aplikasi dari awal, meliputi LMS, sistem webinar, katalog buku, profil perusahaan dengan tur kampus 3D, serta sistem OBE dan akreditasi LAM-PTKes.</li>
+        <li>Menguji 1.000 pendaftaran webinar serentak dan membuat fitur sertifikat PDF otomatis di dua portal.</li>
+        <li>Bersama tim, menambahkan AI Tutor, penilaian esai otomatis, dan gim UKOM di dua platform CBT.</li>
+        <li>Menyiapkan migrasi data 751 institusi dan 300+ soal UKOM Kebidanan beserta pembahasannya.</li>
+        <li>Mengelola rilis melalui GitLab CI/CD, Docker Compose, Nginx, dan SSL di VPS Linux.</li>
+      </ul>
+    </article>
+    <article>
+      <span class="period">Des 2025 – Jan 2026</span>
+      <h3>Frontend Developer · NashTa Group</h3>
+      <p>Membuat formulir masuk dan mengelola sesi dengan React Hook Form dan Context API. Mengintegrasikan API presensi berbasis lokasi dan riwayat cuti.</p>
+    </article>
+    <article>
+      <span class="period">Jul – Des 2025</span>
+      <h3>Fullstack Developer Trainee · Koda Tech Academy</h3>
+      <p>Membuat aplikasi tiket dan pengelola tugas dengan React, Go, dan PostgreSQL.</p>
+    </article>
+    <article class="rows">
+      <div><h3>Document Controller · PT Acset Indonusa Tbk</h3><span class="period">Sep 2023 – Mar 2025</span></div>
+      <div><h3>Graphic Designer · Dinas Pariwisata Kabupaten Karimun</h3><span class="period">Jan – Sep 2023</span></div>
+      <div><h3>Technical Intern · Telkom Indonesia</h3><span class="period">Jan – Feb 2020</span></div>
+    </article>
+  </section>
+  <section>
+    <h2>Keahlian teknis</h2>
+    <dl class="skills">
+      <dt>Frontend</dt><dd>React, Next.js, JavaScript, TypeScript, Redux Toolkit, Tailwind CSS</dd>
+      <dt>Backend</dt><dd>Go (Gin, Fiber), Node.js, Express, REST API</dd>
+      <dt>Basis data</dt><dd>PostgreSQL, MySQL, SQLite, Redis, Supabase</dd>
+      <dt>Infrastruktur</dt><dd>Linux, Nginx, Docker, Docker Compose, Git, GitLab CI/CD, Kafka</dd>
+    </dl>
+  </section>
+  <section class="works">
+    <h2>Proyek pilihan</h2>
+    <p><strong>Company Profile Optimal</strong> · Tur kampus 3D dan simulator CBT di browser.</p>
+    <p><strong><a href="https://cbt.klinikukom.id/">CBT Klinik UKOM</a></strong> · Simulasi ujian, riwayat latihan, dan pembahasan soal.</p>
+    <p><strong><a href="https://www.cbtoptimal.com/">CBT Optimal</a></strong> · Simulasi UKOM dan laporan hasil per kompetensi untuk bidan dan perawat.</p>
+    <p><strong><a href="https://cbt.klinikukom.id/sertifikat/d/keperawatan">Presensi Webinar Klinik UKOM</a></strong> · Pencatatan kehadiran dan penerbitan sertifikat.</p>
+    <p><strong><a href="https://nuansafajarcemerlang.com/">Nuansa Fajar Cemerlang</a></strong> · Katalog buku terhubung ke Shopee dan Tokopedia.</p>
+    <p><strong><a href="https://tickitz-cinema-react.vercel.app/">Tickitz Cinema</a></strong> · Simulasi pemesanan tiket dengan pilihan film, jadwal, dan kursi.</p>
+    <p><strong><a href="https://github.com/Anggiprayoga28/Koda-B4-HTML">Wazwez</a></strong> · Daftar tugas dengan tenggat, subtugas, dan pengurutan berdasarkan waktu.</p>
+  </section>
+  <section>
+    <h2>Pendidikan dan pelatihan</h2>
+    <div class="rows">
+      <div><h3>Fullstack Golang Web Development · Koda Tech Academy</h3><span class="period">Jun 2025 – sekarang</span></div>
+      <div><h3>Frontend dan Fullstack Web · PT. DumbWays Indonesia Teknologi</h3><span class="period">Apr – Mei 2025</span></div>
+      <div><h3>S1 Teknik Informatika · Universitas Riau · IPK 3,23</h3><span class="period">Agu 2017 – Okt 2022</span></div>
+    </div>
+  </section>
+</body>
+</html>

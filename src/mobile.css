@@ -1,0 +1,245 @@
+/* Compact portrait screens get a vertical album, with the same section order. */
+@media (max-width:720px) and (orientation:portrait), (max-width:650px) {
+  :root {
+    --sheet-width:min(100%,545px);
+    --nav-height:clamp(60px,14.4vw,76px);
+    --grid-size:clamp(19px,5.7vw,31px);
+  }
+  .bar { padding-inline:3%; font-size:clamp(17px,4.72vw,25px); max-width:630px }
+  .bar nav { gap:1.4vw }
+  .bar nav a { min-height:44px }
+  .brand { gap:.15em; font-size:.87em }
+  .brand .monogram { width:1.45em; height:1.59em }
+  .brand .rays { margin-top:-1.1em }
+  .tab { padding-inline:.30em }
+  .tab::before { inset:14% -1% }
+  .tab::after { bottom:7% }
+  .bar .ink-link { padding:.25em .46em; gap:.26em }
+  .bar .ink-link::before { inset:8% 0 }
+  .bar .ink-link svg { width:1.12em }
+  .string { stroke-width:clamp(2.2px,.64cqw,4px) }
+  .hero { height:clamp(calc(176cqw + var(--nav-height)),100svh,calc(197cqw + var(--nav-height))) }
+  .cover-art { height:154cqw; margin-top:-8cqw }
+  .greeting { font-size:8.4cqw; left:11%; top:0 }
+  .flight { top:-.5%; width:39%; left:45% }
+  .name-art { scale:1.57; transform-origin:left top; left:7%; top:13.3% }
+  .role { left:50%; top:43%; translate:-50% 0; padding:3cqw 5cqw 3.5cqw; font-size:6.18cqw; z-index:2 }
+  .portrait-art { width:57.8%; top:57%; left:21.5%; right:auto }
+  .location { left:58%; bottom:-26%; font-size:6.22cqw }
+  .location-arrow { left:18%; bottom:-28%; width:33% }
+  .portrait-wrap { filter:drop-shadow(.5cqw 1.92cqw 1.65cqw #21181d42) }
+  .scroll-link { left:10%; bottom:2.6%; font-size:clamp(10px,2.66cqw,14px) }
+
+  .about {
+    display:grid; grid-template-columns:46% 54%; height:auto;
+    row-gap:5cqw; padding:18cqw 9cqw 14cqw;
+  }
+  .album { width:78cqw; height:74cqw; grid-column:1/-1; grid-row:1; margin:0 auto 9cqw }
+  .main-print,.photo,.polaroid { box-shadow:0 .18cqw .4cqw #1b172222,.6cqw 1.3cqw 2.2cqw #251f1736 }
+  .main-print { padding:1.6cqw }
+  .main-print::before { inset:55% 1.6cqw 1.6cqw }
+  .main-print figcaption { font-size:8.6cqw; top:-8.1cqw }
+  .main-print span { font-size:6.25cqw; bottom:5.8cqw; left:17% }
+  .photo { padding:.75cqw }
+  .photo .pin { width:3.2cqw; top:-1.6cqw }
+  .p2 { left:-3% }
+  .bio-text,.bio-aside { display:contents }
+  .bio-text h2 { grid-area:2/1; margin:0 0 3cqw; font-size:8.9cqw }
+  .bio-text h2 em { font-size:8.8cqw; margin-bottom:.75cqw }
+  .bio-text h2 svg { width:74% }
+  .bio-text p,.bio-aside p { font-size:clamp(14px,4.04cqw,21px); line-height:1.55 }
+  .bio-text p { grid-area:2/2; letter-spacing:-.056em }
+  .bio-aside p { grid-row:3; grid-column:1/-1 }
+  .bio-aside p span { border-width:.38cqw }
+  .bio-buttons { grid-area:4/1; margin:1cqw 0 0; gap:0; flex-direction:column; align-items:flex-start }
+  .cv { font-size:5.1cqw; padding:2.45cqw 4cqw; min-height:44px }
+  .history-link { font-size:5.4cqw; padding-block:.25em; min-height:44px }
+  .player-wrap { grid-area:4/2; margin:0 }
+  .player { width:45cqw; max-width:100%; padding:2.5cqw 2cqw; gap:2.3cqw; min-height:60px }
+  .player .tape { width:12cqw; height:4.8cqw; top:-1.95cqw }
+  .vinyl { width:14.5cqw }
+  .track { gap:.86cqw; width:auto }
+  .track strong { font-size:3.51cqw }
+  .track small { font-size:3.1cqw }
+  .now-playing { font-size:4.6cqw; bottom:111%; left:23% }
+  .play { width:4.45cqw; height:4.45cqw }
+  .wave { height:3.8cqw; gap:.35cqw }
+  .wave i { width:.48cqw }
+
+  .skills { height:152cqw }
+  .tech-area { font-size:4.3cqw }
+  .tech-area h3 { font-size:6.3cqw }
+  .front { top:9%; left:7% }
+  .front .doodle { width:26%; left:59% }
+  .back { top:9%; right:5% }
+  .back .doodle { width:28%; left:45% }
+  .database { left:8%; bottom:9.5% }
+  .database .doodle { width:50%; top:-43%; left:99% }
+  .deploy { right:8%; bottom:9% }
+  .deploy .doodle { width:65%; top:-52%; left:-67% }
+  .stack-title { scale:1.39; top:39% }
+  .skills .note { scale:1.72 }
+  .tech-sign { top:25%; left:51% }
+  .tech-js { top:35%; left:12% }
+  .tech-db { top:65%; left:15.5% }
+  .tech-go { top:65%; right:15% }
+  .sql { display:none }
+  .stack-caption { font-size:3.2cqw; bottom:2.6% }
+
+  .steps { height:156cqw; padding:17cqw 7cqw 0 }
+  .steps .golden { width:4cqw; top:7.5% }
+  .gold-thread { top:8%; left:-19% }
+  .process-heading span { font-size:3.1cqw; margin-bottom:1.4cqw; display:block }
+  .process-heading h2 { font-size:12.45cqw; letter-spacing:-.05em }
+  .start-note { top:10%; right:4%; font-size:4.4cqw; rotate:-8deg }
+  .start-note .doodle { right:-1cqw; left:auto; top:161%; width:49% }
+  .steps ol { inset:25% 6% 10%; flex-direction:column }
+  .step {
+    width:100%; height:33%; display:grid; grid-template-columns:43% 57%; grid-template-rows:50% 50%; place-items:center;
+  }
+  .step>svg { grid-area:1/1/3/2; width:100%; height:auto; margin:0 }
+  .step h3 { grid-area:1/2; width:39cqw; padding:2cqw 1cqw; font-size:6cqw; align-self:end }
+  .step p { grid-area:2/2; font-size:4.06cqw; align-self:start; margin-top:2.6cqw }
+  .steps .route { display:none }
+
+
+  .works { height:auto; padding:18cqw 0 11cqw; min-height:94svh }
+  .gallery-heading { padding-right:11cqw }
+  .gallery-heading h2 { font-size:9.18cqw; padding:1.6cqw 4.9cqw 2.6cqw }
+  .gallery-heading em { font-size:10.25cqw; padding-left:.55cqw }
+  .gallery-heading .tape { width:18cqw; height:5.65cqw }
+  .gallery-heading .clip { left:-1.7% }
+  .gallery-heading .github-stamp { right:4cqw }
+  .github-stamp,.tech-list .github-stamp { width:max(11.45cqw,40px) }
+  .gallery-heading .star-2 { display:none }
+  .cards { flex-direction:column; gap:12cqw; align-items:center; margin-top:11cqw }
+  .cards li { width:70cqw; max-width:none }
+  .cards.paired { gap:12cqw }
+  .cards [data-slug="karya-optimal"] .caption b { font-size:4.74cqw }
+  .cards [data-slug="karya-cbt-klinik"] .caption b { font-size:6.2cqw }
+  #karya-optimal .caption b { font-size:3.83cqw }
+  .cards .site-link,.cards [data-slot] .site-link {
+    width:max(40px,10.2cqw); height:max(40px,10.2cqw); border-width:2px; top:-2.5cqw; right:-4cqw;
+  }
+  .cards [data-slot="1"] .site-link { top:0 }
+  .detail-links:has(.zoom-icon) { gap:2.1cqw }
+  .detail-links:has(.zoom-icon) .next { font-size:4.86cqw; padding-inline:3.4cqw }
+  .detail-links:has(.zoom-icon) a { font-size:5.25cqw }
+  #karya-cbt-klinik .caption b { font-size:4.83cqw }
+  .detail-links .zoom-icon { width:max(35px,9.6cqw); height:max(35px,9.6cqw) }
+
+  .polaroid { padding:2.1cqw 2.1cqw 3.1cqw }
+  .polaroid .number { font-size:4.5cqw; padding:1.25cqw 4cqw; top:-2.1cqw; left:1cqw }
+  .polaroid .pin { width:5cqw; top:-1.56cqw; left:49% }
+  .polaroid .tape { height:7cqw; top:-3.4cqw }
+  .polaroid .preview { aspect-ratio:1.24 }
+  .polaroid img { object-position:50% 0 }
+  .cards [data-slot="0"] .polaroid { rotate:-4deg }
+  .cards [data-slot="2"] .polaroid { rotate:-3deg }
+  .cards [data-slot="1"] .polaroid { rotate:4deg }
+  .caption { border-width:1px; padding:1.6cqw .35cqw }
+  .caption b { font-size:6.2cqw }
+  .caption small { font-size:3.82cqw }
+  .tagline { font-size:5.4cqw; padding:.84cqw 0 }
+  .album-controls { display:flex; flex-direction:column; gap:3.8cqw; padding:0; margin:10cqw 0 0 }
+  .album-top { display:flex; margin-top:7cqw; gap:4cqw }
+  .album-top .all-projects { order:-1 }
+  .album-controls .tip { display:none }
+  .all-projects { font-size:5.35cqw; min-height:44px; rotate:-1.5deg }
+  .page-switch { font-size:6.6cqw; gap:1.58cqw }
+  .page-switch button { width:12cqw; height:max(11.6cqw,44px) }
+  .page-switch [data-page]::before { inset:4% }
+  .cards { touch-action:pan-y pinch-zoom }
+
+  .details { padding:0 9.5cqw 1cqw 12.3cqw }
+  .project-detail { display:flex; flex-direction:column; gap:8cqw; margin-top:8cqw }
+  .expanded { width:91%; rotate:-2.2deg }
+  .expanded .preview { aspect-ratio:1.4 }
+  .detail-copy { width:100% }
+  .detail-copy>span { font-size:6.2cqw }
+  .detail-copy h3 { font-size:7.5cqw; margin-top:1.2cqw; padding-bottom:2.6cqw }
+  .detail-copy p { font-size:clamp(15px,4.1cqw,22px); margin:3.9cqw 0 }
+  .tech-list { gap:2cqw }
+  .tech-list span { font-size:3.9cqw; padding:2cqw 1.82cqw }
+  .detail-links { gap:5cqw; margin-top:5cqw }
+  .detail-links .next { font-size:5.6cqw; padding:3cqw 5cqw; min-height:44px }
+  .detail-links :is(a,.zoom),.gallery-back { font-size:5.9cqw }
+  .gallery-back { width:max-content; margin:5cqw auto 2cqw }
+
+  .contact { height:128cqw }
+  .contact .note { width:29.3cqw; height:14.6cqw; font-size:4.2cqw; top:16% }
+  .contact .note .pin { width:4cqw; top:-1cqw }
+  .contact .note svg { width:6.4cqw }
+  .web-note { left:5.4% }
+  .app-note { right:6.1% }
+  .app-note .tape { width:15cqw; height:5cqw }
+  .contact-arrows { width:27%; left:36%; top:21% }
+  .invite { left:5.5%; width:89%; top:27.6%; height:35% }
+  .invite h2 { font-size:12.86cqw }
+  .swash { top:4% }
+  .email { left:9%; top:58%; width:82%; font-size:4.22cqw; min-height:44px; padding:4cqw 2cqw 3.5cqw }
+  .dm { left:10%; top:72%; width:22%; font-size:5.07cqw }
+  .dm img { margin-bottom:1.75cqw }
+  .talk { left:40%; top:74.5%; font-size:7cqw }
+  .see-work { top:85.5%; right:14%; padding:3.2cqw 4.7cqw; font-size:5cqw; min-height:44px }
+  footer { height:clamp(128px,34vw,175px) }
+  .foot-row {
+    grid-template-columns:1fr 1fr; grid-template-rows:auto auto; row-gap:2vw;
+    max-width:590px; padding:0 7vw 4.4vw; font-size:clamp(14px,4vw,20px);
+  }
+  .socials { grid-row:1; grid-column:1/-1; gap:5vw }
+  .socials svg { width:1.55em; height:1.55em }
+}
+
+@media (max-width:374px) {
+  .brand span,.brand .rays { display:none }
+  .bar nav { gap:1.5vw }
+  .bar { padding-inline:3%; font-size:clamp(15px,5.28vw,19px) }
+  .bio-text p { font-size:4.05cqw }
+  .bio-aside p { font-size:4.2cqw }
+  .scroll-link { bottom:1.85% }
+  .player { width:45.5cqw }
+}
+
+@media (min-width:721px) and (max-aspect-ratio:1/1) {
+  .hero { height:min(88cqw,100svh) }
+  .about,.skills { height:85cqw }
+  .works { padding-top:14cqw; min-height:85cqw }
+}
+
+
+@media (max-width:720px) and (orientation:portrait), (max-width:650px) {
+  .works { padding-top:max(calc(var(--nav-height) + 18px),18cqw) }
+  .bio-text,.bio-aside { opacity:1 !important }
+}
+@media (max-width:720px) and (max-aspect-ratio:1/2) {
+  .scroll-link { bottom:3% }
+}
+@media (max-width:540px) and (min-aspect-ratio:1/2) {
+  .hero { min-height:calc(153cqw + var(--nav-height)); height:100svh }
+  .cover-art { scale:.88; margin-top:-10cqw }
+  .scroll-link { bottom:1.4% }
+}
+
+@media (max-width:540px) and (min-aspect-ratio:3/5) {
+  .cover-art { scale:.84 }
+}
+@media (min-width:651px) and (orientation:landscape) and (max-height:500px) {
+  :root { --nav-height:50px; --sheet-width:min(100%,max(555px,145svh)) }
+  .bar { max-width:900px }
+  .bar .tab { min-height:36px }
+  .hero { min-height:calc(57cqw + var(--nav-height)) }
+  .cover-art { margin-top:0 }
+  .scroll-link { left:7.5%; bottom:1.5%; font-size:10px }
+  .bio-text,.bio-aside { font-size:2cqw }
+  .detail-copy p { font-size:2.13cqw }
+  .gallery-back { min-height:0; padding-block:.4cqw }
+}
+
+@media (min-width:651px) and (min-aspect-ratio:4/3) {
+  .cards { margin-top:5.75cqw }
+  .cards .preview { aspect-ratio:1.155 }
+  .album-controls { margin-top:2.78cqw }
+  .project-detail { margin-top:3.7cqw }
+  .gallery-back { margin-top:.4cqw }
+}

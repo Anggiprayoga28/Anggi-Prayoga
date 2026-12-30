@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3e9">
+  <meta name="description" content="Portofolio Anggi Prayoga, Fullstack Developer di Jakarta. Lihat pengalaman kerja, pendidikan, rekomendasi LinkedIn, dan proyek web saya dengan React dan Go.">
+  <title>Anggi Prayoga — Fullstack Developer</title>
+  <link rel="icon" href="assets/anggi.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/images/anggi.jpg">
+  <link rel="stylesheet" href="src/paper.css">
+  <link rel="stylesheet" href="src/layout.css">
+  <link rel="stylesheet" href="src/mobile.css">
+  <link rel="stylesheet" href="src/journey.css">
+  <link rel="stylesheet" href="src/videos.css">
+  <link rel="stylesheet" href="src/motion.css">
+  <script>
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !location.hash) {
+      document.documentElement.classList.add('intro');
+      window.introGuard = setTimeout(() => document.documentElement.classList.remove('intro'), 3500);
+    }
+  </script>
+  <noscript><style>
+    #projek { height:auto }
+    #projek .detail-links button, #projek .gallery-back { display:none }
+    #projek .expanded { pointer-events:none }
+  </style></noscript>
+  <script defer src="src/scrapbook.js"></script>
+</head>
+<body>
+  <a class="skip" href="#tentang">Langsung ke profil</a>
+  <svg class="symbols" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="letter-a" viewBox="0 0 54 60">
+        <path d="M4 36 31 4C37-2 47 1 48 9l.5 20q8 6 0 13v9c-.2 10-18 11-19 0l-1-6-9 2Q-2 53 4 36" fill="currentColor"/>
+        <path d="M11 39 39 9l-1 41M20 32l22-4" fill="none" stroke="#fffdf4" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.6"/>
+      </symbol>
+      <symbol id="envelope" viewBox="0 0 42 30">
+        <g stroke="currentColor" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M2 3 40 2l-1 25-36 1Z" fill="var(--flap,none)"/>
+          <path d="m3 4 18 13L39 3M3 27l13-13m10 0 13 12"/>
+        </g>
+      </symbol>
+      <symbol id="accent" viewBox="0 0 42 38">
+        <path d="M3 16 16 3M11 23l27-9M9 31l21 3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3"/>
+      </symbol>
+      <symbol id="underline" viewBox="0 0 210 14" preserveAspectRatio="none">
+        <path d="M3 10Q102 1 207 4Q171 5 97 12Q144 8 194 10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </symbol>
+      <symbol id="clip" viewBox="0 0 26 66">
+        <path id="clip-path" d="M21 43V14C21 1 3 1 3 14v38c0 14 20 14 20 0V16C23 6 9 6 9 16v32q1 8 7 3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <use href="#clip-path" stroke="#79786f" stroke-width="3.6"/>
+        <use href="#clip-path" stroke="#eeeade" stroke-width="2.2"/>
+        <use href="#clip-path" stroke="#fffefb" stroke-width="0.9" x="-0.5"/>
+      </symbol>
+      <symbol id="spark" viewBox="0 0 52 70">
+        <path d="M26 3Q26 29 49 35Q25 39 26 66Q23 39 3 34Q23 31 26 3Z" stroke="currentColor" fill="#faf8ef" stroke-width="2.2" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="download" viewBox="0 0 28 28">
+        <path d="M14 2v16m-9-8 9 8 8-8M3 19v6l22-1v-5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" fill="none"/>
+      </symbol>
+      <symbol id="github" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12 .7A11.6 11.6 0 0 0 8.3 23.3c.6.1.8-.2.8-.5v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.7-1.4-1.7-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.2 1.9 1.2 1 1.9 2.9 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.4 1.3-3.2-.2-.3-.6-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.9 0c2.2-1.5 3.2-1.2 3.2-1.2.7 1.6.3 2.8.1 3.1.9.8 1.3 1.9 1.3 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.8.5A11.6 11.6 0 0 0 12 .7Z"/>
+      </symbol>
+      <symbol id="linkedin" viewBox="0 0 24 24">
+        <path fill="currentColor" fill-rule="evenodd" d="M2 0h20q2 0 2 2v20q0 2-2 2H2q-2 0-2-2V2q0-2 2-2ZM5.3 3.1a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 1 0 0-4.2Zm-1.8 6v11.3h3.6V9.1Zm5.8 0v11.3h3.6v-5.6q0-3 2.3-3 1.9 0 1.9 2.8v5.8h3.5v-6.6q0-5-4.1-5a4 4 0 0 0-3.7 2v-1.7Z"/>
+      </symbol>
+    </defs>
+  </svg>
+  <div class="opening" aria-hidden="true">
+    <div class="opening-group">
+      <div class="opening-mark">
+        <span class="scrap"><svg><use href="#letter-a"/></svg></span>
+        <svg class="rays"><use href="#accent"/></svg>
+      </div>
+      <span class="progress">0%</span>
+    </div>
+  </div>
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="#beranda" aria-label="Anggi Prayoga, ke beranda">
+        <svg class="monogram" aria-hidden="true"><use href="#letter-a"/></svg>
+        <span>Anggi</span>
+        <svg class="rays" aria-hidden="true"><use href="#accent"/></svg>
+      </a>
+      <nav aria-label="Navigasi utama">
+        <a class="tab" href="#beranda" aria-current="location">Beranda</a>
+        <a class="tab" href="#tentang">Tentang</a>
+        <a class="tab" href="#pengalaman">Karier</a>
+        <a class="tab" href="#projek">Projek</a>
+        <a class="ink-link scrap" href="#kontak"><svg aria-hidden="true"><use href="#envelope"/></svg>Kontak</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="paper-width">
+      <svg class="strings" id="strings" aria-hidden="true" preserveAspectRatio="none">
+        <path id="blue-string" class="string indigo-line"/>
+        <path id="career-string" class="string red-line"/>
+        <path id="letters-string" class="string indigo-line"/>
+        <path id="red-string" class="string red-line"/>
+        <path id="short-string" class="string red-line"/>
+        <path id="last-string" class="string red-line"/>
+      </svg>
+      <section class="hero sheet" id="beranda" aria-label="Beranda">
+        <div class="cover-art">
+          <p class="greeting">Halo, saya<svg aria-hidden="true"><use href="#underline"/></svg></p>
+          <svg class="flight" viewBox="0 0 182 50" aria-hidden="true">
+            <path class="dashes" d="M2 17C32 44 91 40 79 14S26 67 128 22"/>
+            <g class="plane">
+              <path d="M132 23 176 2l-18 40-7-13Z" fill="#fffef7" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6"/>
+              <path d="m151 29 25-27-21 31 3 9Z" fill="#fadd46" stroke="currentColor" stroke-width="1.4"/>
+              <path d="m156 32-6 9 1-12 25-27Z" fill="currentColor"/>
+            </g>
+          </svg>
+          <div class="name-art">
+            <h1>
+              <span class="sr-only">Anggi Prayoga</span>
+              <span class="line top" aria-hidden="true">
+                <span class="tile"><b>A</b></span><span class="tile"><b>N</b></span><span class="tile"><b>G</b></span><span class="tile"><b>G</b></span><span class="tile"><b>I</b></span>
+              </span>
+              <span class="line bottom" aria-hidden="true">
+                <span class="tile"><b>P</b></span><span class="tile"><b>R</b></span><span class="tile"><b>A</b></span><span class="tile"><b>Y</b></span><span class="tile"><b>O</b></span><span class="tile"><b>G</b></span><span class="tile"><b>A</b></span>
+              </span>
+            </h1>
+            <i class="tape piece-1"></i><i class="tape piece-2"></i>
+            <svg class="clip" aria-hidden="true"><use href="#clip"/></svg>
+            <i class="pin blue" id="first-pin"></i>
+          </div>
+          <p class="role scrap">Fullstack Developer</p>
+          <div class="portrait-art">
+            <div class="sun"></div>
+            <svg viewBox="0 0 330 330" class="orbit" aria-hidden="true">
+              <path d="M34 236C-26 136 51 -12 195 14M235 27C327 58 342 184 292 245M303 225C280 293 171 343 86 299C-38 234 1 39 159 26Q216 20 254 42"/>
+            </svg>
+            <svg class="spark large" aria-hidden="true"><use href="#spark"/></svg>
+            <svg class="spark small" aria-hidden="true"><use href="#spark"/></svg>
+            <div class="portrait-wrap">
+              <svg class="portrait" role="img" aria-label="Foto Anggi Prayoga" viewBox="190 55 660 886">
+                <defs>
+                  <path id="silhouette" d="M245 763 239 709 246 626 259 559 282 505 298 480 348 454 402 439 429 403 447 392 442 356 429 329 405 306 392 275 394 260 402 253 392 222 399 174 425 141 463 114 505 105 518 98 562 102 607 126 628 153 646 196 642 230 634 259 640 273 625 310 606 330 585 367 578 399 603 435 664 458 700 473 744 510 772 558 786 603 806 676 810 757 801 814 784 847 714 851 693 885 641 873 566 895 463 891 417 903 282 886 265 868Z"/>
+                  <clipPath id="portrait-cut"><use href="#silhouette"/></clipPath>
+                </defs>
+                <use href="#silhouette" stroke="#fffcf3" stroke-width="38" stroke-linejoin="round" fill="#fffdf6"/>
+                <image href="assets/images/anggi.jpg" width="1024" height="1024" clip-path="url(#portrait-cut)"/>
+              </svg>
+            </div>
+            <svg class="location-arrow doodle" viewBox="0 0 86 55" aria-hidden="true"><path d="M82 39Q29 77 12 5L3 24M12 5l11 16"/></svg>
+            <p class="location">Jakarta, ID<svg aria-hidden="true"><use href="#underline"/></svg></p>
+          </div>
+        </div>
+        <a class="scroll-link" href="#tentang"><span>Gulir ke bawah</span>
+          <svg viewBox="0 0 20 26" class="doodle" aria-hidden="true"><path d="M9 2 10 23M2 15l8 8 8-8"/></svg>
+        </a>
+      </section>
+      <section class="about sheet" id="tentang" aria-labelledby="about-title">
+        <div class="bio-text reveal" style="--delay:.18s">
+          <h2 id="about-title"><em>Sedikit</em>tentang<br>saya<svg aria-hidden="true"><use href="#underline"/></svg></h2>
+          <p>Saya Anggi,<br><mark>fullstack developer</mark><br>di Jakarta.</p>
+          <div class="bio-buttons">
+            <a class="cv scrap" href="assets/CV-Anggi-Prayoga.pdf" target="_blank" rel="noopener" download="CV-Anggi-Prayoga.pdf"><svg aria-hidden="true"><use href="#download"/></svg>CV</a>
+            <a class="history-link" href="#pengalaman">Pengalaman<span aria-hidden="true"> ↓</span></a>
+          </div>
+        </div>
+        <div class="album">
+          <figure class="main-print reveal">
+            <img alt="Potret Anggi Prayoga" src="assets/images/profil.jpg" width="853" height="1280">
+            <span>Salam kenal!<svg aria-hidden="true"><use href="#underline"/></svg></span>
+            <figcaption>Anggi Prayoga</figcaption>
+          </figure>
+          <figure class="photo p1 reveal" aria-hidden="true"><img src="assets/images/buku.jpg" alt=""><i class="pin" id="album-pin"></i></figure>
+          <figure class="photo p2 reveal" aria-hidden="true"><img src="assets/images/coffee.jpg" alt=""><i class="pin"></i></figure>
+          <figure class="photo p3 reveal" aria-hidden="true"><img src="assets/images/avatar.jpg" alt=""><i class="pin"></i></figure>
+          <figure class="photo p4 reveal" aria-hidden="true"><img src="assets/images/tickitz.jpg" alt=""><i class="pin"></i></figure>
+          <figure class="photo p5 reveal" aria-hidden="true"><img src="assets/images/anggi.jpg" alt=""><i class="pin" id="album-end"></i></figure>
+        </div>
+        <div class="bio-aside reveal" style="--delay:.4s">
+          <p>Saya lulusan Teknik Informatika Universitas Riau. Saya membangun aplikasi web dengan <span>React dan Go.</span></p>
+          <div class="player-wrap">
+            <button type="button" class="player scrap" aria-pressed="false">
+              <span class="sr-only" id="player-action">Putar </span>
+              <span class="now-playing" aria-hidden="true">Lagi diputar</span>
+              <span class="tape"></span>
+              <span class="vinyl" aria-hidden="true"></span>
+              <span class="track"><strong>Sore di Jakarta</strong><small>Instrumental</small>
+                <span class="player-controls" aria-hidden="true"><i class="play"></i><span class="wave"></span></span>
+              </span>
+            </button>
+            <audio id="song" preload="none" src="assets/sore-di-jakarta.mp3"></audio>
+            <span id="music-status" role="status"></span>
+          </div>
+        </div>
+      </section>
+      <section class="journey sheet" id="pengalaman" aria-labelledby="experience-title">
+        <div class="workbook reveal">
+          <i class="pin" id="job-pin" aria-hidden="true"></i>
+          <h2 class="scrap" id="experience-title">Pengalaman<svg class="clip" aria-hidden="true"><use href="#clip"/></svg></h2>
+          <details name="pekerjaan" open>
+            <summary>
+              <span><strong>Software Engineer</strong>PT Optimal Untuk Negeri</span>
+              <span class="period"><time datetime="2026-01">Jan 2026</time> – sekarang</span>
+            </summary>
+            <p><span class="work-meta">Kontrak · Jakarta Barat</span>Saya membangun dan merilis lima aplikasi dengan React dan Go, termasuk sistem webinar yang saya uji dengan 1.000 pendaftaran serentak. Bersama tim, saya mengembangkan fitur di dua platform CBT.
+              <button class="record-open" type="button" aria-haspopup="dialog" aria-controls="optimal-record" hidden>Rincian 7 proyek <span aria-hidden="true">↗</span></button>
+            </p>
+          </details>
+          <details name="pekerjaan">
+            <summary>
+              <span><strong>Frontend Developer</strong>NashTa Group</span>
+              <span class="period"><time datetime="2025-12">Des 2025</time> – <time datetime="2026-01">Jan 2026</time></span>
+            </summary>
+            <p><span class="work-meta">Berbasis proyek · Depok</span>Saya membuat formulir masuk dengan React Hook Form, mengelola sesi lewat Context API, serta menghubungkan aplikasi ke API presensi dan riwayat cuti. Saya juga menangani kendala izin lokasi.</p>
+          </details>
+          <details name="pekerjaan">
+            <summary>
+              <span><strong>Fullstack Developer Trainee</strong>Koda Tech Academy</span>
+              <span class="period"><time datetime="2025-07">Jul</time> – <time datetime="2025-12">Des 2025</time></span>
+            </summary>
+            <p><span class="work-meta">Paruh waktu · Kabupaten Bogor</span>Saya membangun aplikasi pemesanan tiket dan pengelola tugas dengan React, Redux Toolkit, Go, dan PostgreSQL. Bersama tim, saya menggunakan Git dan menjalankan layanan dengan Docker di Linux.</p>
+          </details>
+          <details name="pekerjaan">
+            <summary>
+              <span><strong>Document Controller</strong>PT Acset Indonusa Tbk</span>
+              <span class="period"><time datetime="2023-09">Sep 2023</time> – <time datetime="2025-03">Mar 2025</time></span>
+            </summary>
+            <p><span class="work-meta">Kontrak · Tanjung Balai Karimun</span>Saya mengelola dokumen kontraktor dan menjadwalkan pengujian bersama Pusat Sertifikasi PLN untuk proyek PLTU Soma Tanjung Balai Karimun. Saya juga meraih juara dua lomba poster HUT ke-30 Acset.</p>
+          </details>
+          <details name="pekerjaan">
+            <summary>
+              <span><strong>Graphic Designer</strong>Dinas Pariwisata Kabupaten Karimun</span>
+              <span class="period"><time datetime="2023-01">Jan</time> – <time datetime="2023-09">Sep 2023</time></span>
+            </summary>
+            <p><span class="work-meta">Penuh waktu · Tanjung Balai Karimun</span>Saya merancang poster, kalender, dan buku dengan CorelDRAW dan Photoshop. Saya juga memotret serta merekam kegiatan di berbagai kecamatan di Kabupaten Karimun.</p>
+          </details>
+          <details name="pekerjaan">
+            <summary>
+              <span><strong>Technical Intern</strong>Telkom Indonesia</span>
+              <span class="period"><time datetime="2020-01">Jan</time> – <time datetime="2020-02">Feb 2020</time></span>
+            </summary>
+            <p><span class="work-meta">Magang · Tanjung Balai Karimun</span>Saya memantau jaringan, mengonfigurasi router, switch, dan access point, serta menangani gangguan internal. Saya menggunakan MikroTik dan Cisco Packet Tracer untuk menyusun topologi jaringan dan mendokumentasikan prosedur teknis.</p>
+          </details>
+        </div>
+        <section class="education" id="pendidikan" aria-labelledby="education-title">
+          <h2 id="education-title" class="reveal">Pendidikan
+            <svg class="doodle cap" viewBox="0 0 110 86" aria-hidden="true">
+              <path d="M5 35 52 10 104 29 56 51 5 35Zm20 8 2 18q33 25 60-5l-1-18M32 48l1 11 5 3M52 30l-38 4-2 22M12 55q-7-1-6 14l5-3 4 3q3-8-3-14M52 29q-6 2 1 3t-1-3Z"/>
+            </svg>
+            <svg class="stroke" aria-hidden="true"><use href="#underline"/></svg>
+          </h2>
+          <article class="school academy reveal" style="--delay:.13s">
+            <i class="pin blue" id="school-pin" aria-hidden="true"></i>
+            <p class="year"><time datetime="2025-06">Jun 2025</time> – sekarang</p>
+            <h3>Koda Tech Academy</h3>
+            <p>Bootcamp Fullstack Golang Web Development</p>
+          </article>
+          <article class="school dumbways reveal" style="--delay:.26s">
+            <i class="tape" aria-hidden="true"></i>
+            <p class="year"><time datetime="2025-04">Apr</time> – <time datetime="2025-05">Mei 2025</time></p>
+            <h3>PT. DumbWays Indonesia Teknologi</h3>
+            <p>Frontend dan Fullstack Web Development</p>
+          </article>
+          <article class="school university reveal" style="--delay:.39s">
+            <svg class="clip" aria-hidden="true"><use href="#clip"/></svg>
+            <p class="year"><time datetime="2017-08">Agu 2017</time> – <time datetime="2022-10">Okt 2022</time></p>
+            <h3>Universitas Riau</h3>
+            <p>S1 Teknik Informatika · IPK 3,23</p>
+          </article>
+          <a href="#rekomendasi" class="voice-jump reveal">Rekomendasi
+            <svg class="doodle" viewBox="0 0 64 50" aria-hidden="true"><path d="M4 4Q58 3 53 45m-12-9 12 10 8-16"/></svg>
+          </a>
+        </section>
+      </section>
+      <section class="voices sheet" id="rekomendasi" aria-labelledby="voices-title">
+        <h2 class="scrap reveal" id="voices-title">Rekomendasi
+          <svg class="spark" aria-hidden="true"><use href="#spark"/></svg>
+          <svg class="spark small" aria-hidden="true"><use href="#spark"/></svg>
+          <i class="tape" aria-hidden="true"></i>
+        </h2>
+        <template id="postcard-layout">
+          <button type="button" class="postcard" aria-haspopup="dialog" aria-controls="letter-reader">
+            <span class="card-date"></span>
+            <span class="card-voice"></span>
+            <span class="card-signature">
+              <span class="card-author"></span>
+              <span class="card-job"></span>
+            </span>
+            <span class="read-letter">Baca lengkap<span class="sr-only"></span><span aria-hidden="true"> ↗</span></span>
+          </button>
+        </template>
+        <div class="postcards" hidden>
+          <div class="postcard-pair reveal" style="--delay:.12s">
+            <i class="pin" id="quote-pin" aria-hidden="true"></i>
+            <i class="pin blue" id="quote-end" aria-hidden="true"></i>
+            <div class="postcard-slots"></div>
+          </div>
+          <div class="quote-controls" role="group" aria-label="Pilihan rekomendasi">
+            <button type="button" data-quote-turn="-1" aria-label="Rekomendasi sebelumnya">←</button>
+            <span class="quote-position" aria-hidden="true"></span>
+            <button type="button" data-quote-turn="1" aria-label="Rekomendasi berikutnya">→</button>
+          </div>
+          <span id="quote-status" role="status" class="sr-only"></span>
+        </div>
+        <div class="letters">
+          <article class="letter">
+            <h3>Itsna Maulana Hasan</h3>
+            <p class="byline"><span>Backend Developer</span> · Bekerja di tim berbeda</p>
+            <time datetime="2025-12-24">24 Desember 2025</time>
+            <blockquote lang="id">
+              <p>Saya mengenal Anggi sebagai teman satu bootcamp di Koda Tech Academy yang punya ketertarikan kuat di front-end development dan UI/UX design. <span class="excerpt">Selama belajar dan mengerjakan tugas bersama, dia terlihat konsisten mengembangkan UI yang rapi, responsif, dan user-friendly.</span></p>
+              <p>Dia cukup solid menggunakan React JS, Redux Toolkit, serta JavaScript modern, dan juga mulai mendalami Golang untuk kebutuhan backend. Dengan dasar HTML, CSS, dan JavaScript yang kuat, dia bisa menerjemahkan desain menjadi tampilan aplikasi yang nyaman digunakan.</p>
+              <p>Selain teknis, dia juga enak diajak diskusi, terbuka untuk belajar hal baru, dan punya growth mindset yang bagus. Menurut saya, Anggi cocok untuk tim yang butuh developer dengan perhatian tinggi pada user experience dan kemauan berkembang di dunia web development.</p>
+            </blockquote>
+          </article>
+          <article class="letter">
+            <h3>Ari Eka Saputra</h3>
+            <p class="byline"><span>Fullstack Developer</span> · Rekan satu tim</p>
+            <time datetime="2025-11-06">6 November 2025</time>
+            <blockquote lang="id">
+              <p><span class="excerpt">Saya merekomendasikan Anggi sebagai Fullstack Developer yang sangat bersemangat dan cepat belajar.</span> Selama pelatihan di Koda Tech, dia aktif menguasai React, Redux, Golang, dan teknologi modern lainnya. Latar belakang desainnya juga membuatnya peka terhadap UI/UX. Anggi adalah orang yang tepat untuk tim yang mencari talenta muda yang berdedikasi dan siap berkembang.</p>
+            </blockquote>
+          </article>
+          <article class="letter">
+            <h3>Mohamad Dimas Prayoga</h3>
+            <p class="byline"><span>Cloud Engineer</span> · Bekerja di tim berbeda</p>
+            <time datetime="2025-11-04">4 November 2025</time>
+            <blockquote lang="id">
+              <p>Saya berkesempatan bekerja bersama Anggi dalam beberapa proyek web development, dan saya sangat terkesan dengan profesionalismenya sebagai seorang Fullstack Developer.</p>
+              <p>Ia memiliki keahlian kuat dalam React.js, JavaScript, Redux, dan Tailwind CSS di sisi front-end, serta menguasai Go (Golang), PostgreSQL, dan Linux di sisi back-end.</p>
+              <p>Anggi tidak hanya memiliki kemampuan teknis yang solid, tetapi juga pemikiran logis dan kemampuan problem solving yang luar biasa. <span class="excerpt">Ia selalu memastikan setiap fitur berjalan efisien dan memiliki struktur kode yang bersih.</span></p>
+              <p>Saya sangat merekomendasikan Anggi untuk posisi Fullstack Web Developer di perusahaan mana pun yang mencari developer dengan kemampuan teknis mendalam dan attitude yang profesional.</p>
+            </blockquote>
+          </article>
+          <article class="letter">
+            <h3>Junita Rahmawati</h3>
+            <p class="byline"><span>Electrical Engineer</span> · Klien</p>
+            <time datetime="2025-08-29">29 Agustus 2025</time>
+            <blockquote lang="en">
+              <p>I had the pleasure of working with Anggi Prayoga as Fullstack Developer, and I can confidently say that he delivered beyond expectations. <span class="excerpt">Anggi combines strong technical expertise with a clear understanding of client needs.</span> He was able to translate our ideas into a functional, user-friendly product while also suggesting improvements that added real value.</p>
+              <p>What impressed me most was his professionalism, responsiveness, and problem-solving mindset. He consistently met deadlines, communicated transparently, and ensured that every detail aligned with our goals. His skills in both front-end and back-end development make him a well-rounded developer who can handle complex projects with ease.</p>
+              <p>I highly recommend Anggi to any company or client looking for a reliable, talented, and dedicated Fullstack Developer. Working with him has been an excellent experience, and I look forward to future collaborations.</p>
+            </blockquote>
+          </article>
+          <article class="letter">
+            <h3>Titus Rangga</h3>
+            <p class="byline"><span>Fullstack Developer</span> · Rekan satu tim</p>
+            <time datetime="2025-08-29">29 Agustus 2025</time>
+            <blockquote lang="id">
+              <p>Saya berkesempatan bertemu dan belajar bersama Anggi saat mengikuti Bootcamp Fullstack Developer di Koda Academy. Selama program, Anggi menunjukkan semangat belajar yang tinggi serta kemampuan teknis yang solid baik di sisi frontend (JavaScript, React) maupun backend (Golang, REST API, Database).</p>
+              <p><span class="excerpt">Anggi juga memiliki kelebihan dalam problem solving dan selalu berusaha mencari solusi terbaik ketika menghadapi tantangan dalam proyek.</span> Tidak hanya itu, Anggi sangat kooperatif, komunikatif, dan mampu bekerja dengan baik dalam tim, sehingga membuat suasana belajar menjadi produktif sekaligus menyenangkan.</p>
+              <p>Dengan kombinasi kemampuan teknis, sikap profesional, dan motivasi yang kuat, saya yakin Anggi akan menjadi seorang Fullstack Developer yang handal dan mampu memberikan kontribusi besar di dunia pengembangan software. Saya sangat merekomendasikan Anggi untuk setiap kesempatan di bidang pengembangan perangkat lunak.</p>
+            </blockquote>
+          </article>
+          <article class="letter">
+            <h3>Federus Rudi</h3>
+            <p class="byline"><span>Software Engineer</span> · Rekan satu tim</p>
+            <time datetime="2025-08-29">29 Agustus 2025</time>
+            <blockquote lang="id">
+              <p>Saya dengan penuh keyakinan merekomendasikan Anggi sebagai seorang profesional yang luar biasa. Anggi adalah sosok yang berdedikasi tinggi, tekun, dan memiliki semangat belajar yang sangat kuat. Sikap positif dan keinginannya untuk terus berkembang membuatnya selalu siap menghadapi berbagai tantangan dengan penuh percaya diri.</p>
+              <p>Selain kemampuan teknis yang sangat baik, Anggi juga dikenal sebagai pribadi yang ramah, komunikatif, dan sangat mudah diajak bekerja sama. Kemampuan Anggi dalam membangun hubungan yang baik dalam tim serta adaptasinya yang cepat terhadap berbagai situasi membuat suasana kerja menjadi lebih harmonis dan produktif.</p>
+              <p>Anggi adalah pribadi yang bertanggung jawab dan pekerja keras, selalu berusaha memberikan hasil terbaik dalam setiap tugas yang diembannya. <span class="excerpt">Baik bekerja secara mandiri maupun dalam tim, Anggi selalu menjadi sosok yang dapat diandalkan dan memberikan kontribusi yang berarti.</span></p>
+              <p>Saya yakin Anggi akan terus berkembang dan menjadi aset berharga bagi setiap organisasi atau proyek yang ia jalani.</p>
+            </blockquote>
+          </article>
+          <article class="letter">
+            <h3>Sidik Wisnu Sasmito</h3>
+            <p class="byline"><span>FullStack Developer</span> · Rekan satu tim</p>
+            <time datetime="2025-08-29">29 Agustus 2025</time>
+            <blockquote lang="id">
+              <p>Saya merekomendasikan Anggi sebagai seorang Full-stack Web Developer yang memiliki keahlian di bidang HTML, CSS, Tailwind, JavaScript, Node.js, PostgreSQL, React.js, dan Go. <span class="excerpt">Ia adalah rekan yang cepat belajar, mampu menyelesaikan masalah secara efisien, serta selalu berkomitmen menghadirkan solusi terbaik dalam setiap proyek</span></p>
+            </blockquote>
+          </article>
+          <article class="letter">
+            <h3>Radif Aghnadiin</h3>
+            <p class="byline"><span>Smart Factory IT System Analyst</span> · Rekan satu tim</p>
+            <time datetime="2025-08-29">29 Agustus 2025</time>
+            <blockquote lang="id">
+              <p>Saya berkesempatan bekerja bersama Anggi di Koda sebagai Fullstack Developer (Golang + React). Selain kemampuan teknisnya yang kuat, yang paling menonjol dari Anggi adalah mindset bisnisnya yang luar biasa. Ia tidak hanya mampu menyelesaikan masalah, tetapi juga dapat mengubah solusi tersebut menjadi sebuah ide bisnis yang bernilai.</p>
+              <p>Anggi juga memiliki kemampuan berbicara yang sangat baik. <span class="excerpt">Ia bisa menjelaskan hal-hal kompleks dengan cara yang sederhana dan mudah dipahami, baik kepada rekan tim maupun pihak non-teknis.</span> Kombinasi antara keahlian teknis, pemikiran bisnis, dan komunikasi yang hebat membuat Anggi menjadi rekan kerja yang sangat berharga.</p>
+              <p>Saya yakin, organisasi mana pun akan sangat beruntung memiliki Anggi di dalam timnya.</p>
+            </blockquote>
+          </article>
+          <article class="letter">
+            <h3>Ma'la Iliyati</h3>
+            <p class="byline"><span>fullstack engineer</span> · Rekan satu tim</p>
+            <time datetime="2025-08-29">29 Agustus 2025</time>
+            <blockquote lang="en">
+              <p>During the Fullstack Web Developer bootcamp at Koda Tech Academy, Anggi demonstrated strong skills in both back-end and front-end development. He built efficient back-end logic using Go and created intuitive front-end interfaces with HTML, CSS, and JavaScript. <span class="excerpt">Alongside his technical expertise, Anggi showed determination, creativity, and a great attitude toward learning.</span> I highly recommend him for any fullstack developer role</p>
+            </blockquote>
+          </article>
+          <article class="letter">
+            <h3>Raihan Insan Kamil</h3>
+            <p class="byline"><span>Software Engineer</span> · Rekan satu tim</p>
+            <time datetime="2025-08-29">29 Agustus 2025</time>
+            <blockquote lang="id">
+              <p>Saya sangat merekomendasikan Anggi sebagai seorang developer yang memiliki keahlian baik di berbagai tech stack modern. Ia menguasai Express.js, React.js, dan Golang, serta berpengalaman menggunakan Docker untuk kebutuhan deployment aplikasi. <span class="excerpt">Anggi memiliki kemampuan problem-solving yang solid, berpikir logis, dan mampu mengintegrasikan berbagai teknologi dengan efektif.</span> Selain itu, ia juga seorang rekan kerja yang komunikatif, suportif, dan dapat diandalkan, sehingga selalu memberikan kontribusi positif bagi tim.</p>
+            </blockquote>
+          </article>
+          <article class="letter">
+            <h3>Rayhan Syahputra</h3>
+            <p class="byline"><span>Software Engineer</span> · Teman belajar</p>
+            <time datetime="2025-08-29">29 Agustus 2025</time>
+            <blockquote lang="en">
+              <p>I’m pleased to recommend Anggi, a passionate and dedicated developer with a strong foundation in front-end technologies, including JavaScript, HTML, CSS, Tailwind CSS, React, and Redux.</p>
+              <p>In addition to front-end development, he has also explored back-end fundamentals with Golang, basic Linux, Docker containerization, and version control using GitHub.</p>
+              <p>Anggi is currently focused on front-end development but is actively working towards becoming a well-rounded full-stack developer. With a strong eagerness to learn and a solid technical base, I’m confident [he/she/they] will continue to grow and contribute meaningfully to any development team.</p>
+              <p>Beyond technical skills, Anggi is also a friendly and approachable individual who brings positive energy to any team setting. <span class="excerpt">He easily connects with others and helps create an engaging and collaborative work atmosphere.</span></p>
+              <p>Feel free to reach out to Rayhan if you're looking for a motivated, capable, and team-friendly developer!</p>
+            </blockquote>
+          </article>
+          <article class="letter">
+            <h3>Muhammad Yusuf</h3>
+            <p class="byline"><span>Frontend dev</span> · Teman belajar</p>
+            <time datetime="2025-08-29">29 Agustus 2025</time>
+            <blockquote lang="id">
+              <p>Sebuah pengalaman berharga bisa belajar bersama dengan mas Anggi, dalam rangka bootcamp intensif Fullstack Developer di Koda Tech Academy. Mas Anggi yang kaya dengan wawasannya, menjadi insight baru yang bisa saya terima baik mengenai technology web, ataupun dalam technology yang lain. <span class="excerpt">Kemampuan dalam komunikasi dan koordinasi menjadikan Mas Anggi sanggup memimpin tim project pengembangan website.</span></p>
+            </blockquote>
+          </article>
+          <article class="letter">
+            <h3>Farid Rhamadhan Darari</h3>
+            <p class="byline"><span>Fullstack Developer</span> · Rekan satu tim</p>
+            <time datetime="2025-08-29">29 Agustus 2025</time>
+            <blockquote lang="en">
+              <p>I had the pleasure of learning with Anggi at Koda Tech Academy, and I was constantly impressed by his front-end abilities. He masters HTML, CSS, and JavaScript with ease and builds interfaces that are both beautiful and functional.</p>
+              <p><span class="excerpt">He's a quick learner, a creative problem-solver, and an awesome guy to work with.</span> He's definitely one of the most skilled developers in our cohort.</p>
+              <p>I highly recommend Anggi for any front-end role. He will be a great hire!</p>
+            </blockquote>
+          </article>
+          <article class="letter">
+            <h3>Febryan Hernanda Mashudi</h3>
+            <p class="byline"><span>Software Engineer</span> · Rekan satu tim</p>
+            <time datetime="2025-08-29">29 Agustus 2025</time>
+            <blockquote lang="en">
+              <p><span class="excerpt">Anggi is a highly talented developer with a keen eye for design.</span> During our Fullstack Go Web Developer bootcamp, she consistently demonstrated strong technical skills, creativity, and an excellent sense of aesthetics in her work. I highly recommend her for any role seeking a skilled fullstack developer who can deliver both functional and visually appealing solutions.</p>
+            </blockquote>
+          </article>
+        </div>
+        <a class="linkedin-notes scrap" href="https://www.linkedin.com/in/anggi-prayoga/details/recommendations/" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true"><use href="#linkedin"/></svg>Lihat di LinkedIn <span aria-hidden="true">↗</span>
+        </a>
+      </section>
+      <section class="skills sheet" id="teknologi" aria-label="Teknologi yang saya pakai">
+        <h2 class="stack-title"><span class="script reveal">Tech<svg aria-hidden="true"><use href="#accent"/></svg></span>
+          <strong class="scrap reveal" style="--delay:.15s">Stack</strong>
+        </h2>
+        <div class="tech-area front reveal">
+          <h3>Frontend</h3><p>React, Next.js,<br>dan Tailwind CSS.</p>
+          <svg class="doodle" viewBox="0 0 50 60" aria-hidden="true"><path d="M41 53Q10 51 20 6M4 23 20 5l10 22"/></svg>
+        </div>
+        <div class="tech-area back reveal">
+          <h3>Backend</h3><p>Autentikasi, API,<br>dan logika aplikasi.</p>
+          <svg class="doodle" viewBox="0 0 65 65" aria-hidden="true"><path d="M4 59Q40 47 48 5M25 24 48 5l11 24"/></svg>
+        </div>
+        <div class="tech-area database reveal">
+          <h3>Basis data</h3><p>Skema, relasi,<br>dan kueri SQL.</p>
+          <svg class="doodle" viewBox="0 0 88 52" aria-hidden="true"><path d="M82 5Q46 31 6 32M27 19 5 32l17 14"/></svg>
+        </div>
+        <div class="tech-area deploy reveal">
+          <h3>Deployment</h3><p>Docker, Nginx,<br>dan VPS Linux.</p>
+          <svg class="doodle" viewBox="0 0 110 47" aria-hidden="true"><path stroke-dasharray="12 9" d="M3 6Q59 2 104 37"/><path d="M92 14l13 24-23 3"/></svg>
+        </div>
+        <div class="note tech-sign reveal" style="--delay:.28s"><i class="pin" id="sign-pin"></i>Anggi Prayoga</div>
+        <div class="note tech-js reveal" style="--delay:.46s"><i class="pin" id="js-pin"></i>Next.js<br>TypeScript</div>
+        <div class="note tech-db reveal" style="--delay:1.07s"><i class="pin blue" id="db-pin"></i>PostgreSQL<br>Redis</div>
+        <span class="sql scrap reveal" style="--delay:1.28s">SQL</span>
+        <div class="note tech-go reveal" style="--delay:1.64s"><i class="pin blue" id="go-pin"></i>Go · Fiber<br>REST API</div>
+        <span class="stack-caption reveal" style="--delay:1.67s">Full-stack developer<svg aria-hidden="true"><use href="#underline"/></svg></span>
+      </section>
+    </div>
+    <section class="process" id="cara-kerja" aria-labelledby="process-title">
+      <div class="rip"></div>
+      <div class="paper-width">
+        <div class="steps">
+          <i class="pin golden"></i>
+          <svg class="gold-thread" viewBox="0 0 200 230" aria-hidden="true"><path d="M194 6C100 4 147 189 0 225"/></svg>
+          <div class="process-heading reveal">
+            <span>Tentang / Proses</span>
+            <h2 id="process-title">Cara kerja</h2>
+          </div>
+          <span class="start-note reveal">dari ide ke web
+            <svg class="doodle" viewBox="0 0 100 56" aria-hidden="true"><path d="M3 3Q73 13 74 49M66 37l8 13 10-12"/></svg>
+          </span>
+          <ol>
+            <li class="step design-step reveal" style="--delay:.15s">
+              <svg viewBox="0 0 215 160" aria-hidden="true">
+                <g class="drawing" transform="rotate(-5 100 90)">
+                  <path d="M25 20H108V47H91V89H25ZM25 35H108M35 48H70M35 57H73M35 68H63"/>
+                  <path class="yellow-ink" d="M32 27h.6m5 0h.6m5 0h.6"/>
+                  <path d="M91 54h84v68H91ZM91 48h84v20H91ZM140 83h25m-25 10h21m-21 10h14"/>
+                  <path class="yellow-ink" d="M98 59h.6m5 0h.6m5 0h.6M99 76h32v37H99ZM99 76l32 37m0-37-32 37M49 100q4 24 33 23m-14-2 14 2-10 15"/>
+                </g>
+              </svg>
+              <h3 class="scrap">Rancang</h3>
+              <p>Saya petakan kebutuhan,<br>alur, dan isi halaman.</p>
+            </li>
+            <li class="step build-step reveal" style="--delay:.75s">
+              <svg viewBox="0 0 215 160" aria-hidden="true">
+                <g class="drawing" transform="rotate(4 110 85)">
+                  <path d="M36 25h142q4 0 4 4v94q0 4-4 4H36q-4 0-4-4V29q0-4 4-4ZM32 44h150M32 134h101"/>
+                  <path class="yellow-ink" stroke-width="3.5" d="M42 35h.2m8 0h.2m8 0h.2"/>
+                  <path class="yellow-ink code-ink" d="m86 78-23 7 24 10m10-1 22-28m8 11 20 8-19 10m28 0h8"/>
+                </g>
+              </svg>
+              <h3 class="scrap">Bangun</h3>
+              <p>Saya hubungkan UI,<br>API, dan basis data.</p>
+            </li>
+            <li class="step launch-step reveal" style="--delay:1.32s">
+              <svg viewBox="0 0 215 160" aria-hidden="true">
+                <g class="launch-plane">
+                  <path d="M30 78 174 10 93 99Z" fill="#fffef3"/>
+                  <path d="m174 10-89 84 8 37Z" fill="#c4c4d6"/>
+                  <path d="M93 131 174 10 127 115Z" fill="#ffe96a"/>
+                  <path d="m174 10-70 89 14 39Z" fill="#f8f7ed"/>
+                  <path class="drawing yellow-ink" d="m43 65 91-43M149 93q12 12 47 4 18-4-31 39" stroke-dasharray="100 12 5 5 6 5 6 5 6 5 6 5 6 5 6 5 6 5"/>
+                </g>
+              </svg>
+              <h3 class="scrap">Rilis</h3>
+              <p>Saya uji di HP dan laptop,<br>lalu pantau performanya.</p>
+            </li>
+          </ol>
+          <svg class="route" viewBox="0 0 1000 90" aria-hidden="true">
+            <g class="drawing yellow-ink">
+              <path stroke-dasharray="8 10" d="M263 55q32 30 64-5t51-15M595 55q32 30 64-5t51-15"/>
+              <path d="m376 25 6 13-13 1m339-14 6 13-13 1"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+    <div class="paper-width">
+      <section class="works sheet" id="projek" aria-labelledby="works-title">
+        <div class="gallery-heading">
+          <h2 class="scrap reveal" id="works-title">Projek <em>pilihan<svg aria-hidden="true"><use href="#underline"/></svg></em>
+            <i class="tape"></i>
+            <svg class="clip" aria-hidden="true"><use href="#clip"/></svg>
+            <svg class="spark star-1" aria-hidden="true"><use href="#spark"/></svg>
+            <svg class="spark star-2" aria-hidden="true"><use href="#spark"/></svg>
+          </h2>
+          <a href="https://github.com/Anggiprayoga28" target="_blank" rel="noopener noreferrer" aria-label="Lihat GitHub Anggi" class="github-stamp scrap"><svg aria-hidden="true"><use href="#github"/></svg></a>
+        </div>
+        <div class="collection" hidden>
+          <ol class="cards" id="album-cards"></ol>
+          <div class="album-controls">
+            <p class="tip"><svg class="doodle" viewBox="0 0 80 45" aria-hidden="true"><path d="M77 38Q33 44 7 6M6 25 7 5l19 7"/></svg><span>Klik foto</span> untuk detail</p>
+            <div class="page-switch" role="group" aria-label="Halaman galeri">
+              <button type="button" data-turn="-1" aria-label="Halaman sebelumnya">←</button>
+              <button type="button" data-turn="1" aria-label="Halaman berikutnya">→</button>
+            </div>
+            <button class="all-projects scrap" type="button" aria-haspopup="dialog" aria-controls="directory">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 2h8v8H2ZM14 2h8v8h-8ZM2 14h8v8H2ZM14 14h8v8h-8Z"/></svg>
+              <span>Semua projek</span>
+            </button>
+          </div>
+          <span class="sr-only" role="status" id="page-status"></span>
+        </div>
+        <template id="card-layout">
+          <li class="reveal">
+            <button type="button" class="polaroid">
+              <span class="sr-only">Lihat detail </span>
+              <span class="number scrap"></span>
+              <i></i>
+              <span class="preview"></span>
+              <span class="tagline"></span>
+              <span class="caption"><b></b><small></small></span>
+            </button>
+          </li>
+        </template>
+        <template id="film-layout">
+          <figure class="polaroid project-film">
+            <i class="pin" aria-hidden="true"></i>
+            <video controls muted playsinline preload="none" aria-describedby="film-description">
+              Browser ini belum mendukung video MP4.
+            </video>
+            <p class="sr-only" id="film-description"></p>
+            <p class="movie-error" role="status" hidden>Video tidak dapat diputar. <a>Unduh MP4</a></p>
+            <figcaption class="caption"><b></b><small></small></figcaption>
+          </figure>
+        </template>
+        <div class="details">
+          <article class="project-detail" id="karya-optimal" aria-labelledby="title-optimal"
+            data-name="Company Profile Optimal" data-owner="Optimal Untuk Negeri" data-tag="Kenali Optimal" data-type="" data-card-src="assets/images/optimal-kartu.jpg">
+            <button type="button" class="polaroid expanded">
+              <span class="sr-only">Kembali ke galeri dari </span>
+              <i class="pin"></i>
+              <span class="preview"><img src="assets/images/optimal.jpg" alt="Pratinjau Company Profile Optimal" loading="lazy"></span>
+              <span class="caption"><b>Company Profile Optimal</b><small></small></span>
+            </button>
+            <div class="detail-copy">
+              <span>Optimal Untuk Negeri</span>
+              <h3 id="title-optimal" tabindex="-1">Company Profile Optimal</h3>
+              <p>Profil PT Optimal Untuk Negeri memperkenalkan layanan pendidikan dan penerbitan. Pengunjung dapat memilih jurusan dan menjelajahi program yang sesuai.</p>
+              <div class="tech-list"><span class="scrap">React</span><span class="scrap">GSAP</span><span class="scrap">Go Fiber</span></div>
+              <div class="detail-links">
+                <button type="button" class="yellow-button scrap next">Berikutnya</button>
+                <button type="button" class="zoom" aria-haspopup="dialog">Lihat gambar ↗</button>
+              </div>
+              <a class="project-movie" href="assets/videos/company-profile-optimal.mp4" download="company-profile-optimal.mp4" data-description="Jelajahi layanan pendidikan, publikasi, dan jadwal program Optimal.">Unduh video <span>0:40</span></a>
+            </div>
+          </article>
+          <article class="project-detail" id="karya-cbt-klinik" aria-labelledby="title-cbt-klinik"
+            data-name="CBT Klinik UKOM" data-owner="Klinik UKOM" data-tag="Latihan sampai siap" data-type="" data-card-src="assets/images/cbt-klinik-kartu.jpg">
+            <button type="button" class="polaroid expanded">
+              <span class="sr-only">Kembali ke galeri dari </span>
+              <i class="pin"></i>
+              <span class="preview"><img src="assets/images/cbt-klinik.jpg" alt="Pratinjau CBT Klinik UKOM" loading="lazy"></span>
+              <span class="caption"><b>CBT Klinik UKOM</b><small></small></span>
+            </button>
+            <div class="detail-copy">
+              <span>CBT Klinik UKOM</span>
+              <h3 id="title-cbt-klinik" tabindex="-1">Tinjau hasil ujian</h3>
+              <p>Setelah simulasi UKOM, peserta bisa meninjau skor dan pembahasan tiap soal. Riwayat latihan menunjukkan perkembangan mereka dari sesi ke sesi.</p>
+              <div class="tech-list"><span class="scrap">React</span><span class="scrap">Go Fiber</span><span class="scrap">PostgreSQL</span></div>
+              <div class="detail-links">
+                <button type="button" class="yellow-button scrap next">Berikutnya</button>
+                <a href="https://cbt.klinikukom.id/" target="_blank" rel="noopener noreferrer">Buka situs ↗</a>
+                <button type="button" class="zoom zoom-icon" aria-haspopup="dialog" aria-label="Lihat gambar proyek" title="Lihat gambar proyek">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>
+                </button>
+              </div>
+              <a class="project-movie" href="assets/videos/cbt-klinik.mp4" download="cbt-klinik.mp4" data-description="Pilih paket, kerjakan tryout, lalu baca pembahasan tiap soal.">Unduh video <span>1:45</span></a>
+            </div>
+          </article>
+          <article class="project-detail" id="karya-cbt-optimal" aria-labelledby="title-cbt-optimal"
+            data-name="CBT Optimal" data-owner="Optimal Untuk Negeri" data-tag="Ukur kesiapan ujian" data-type="UKOM" data-card-src="assets/images/cbt-optimal-kartu.jpg">
+            <button type="button" class="polaroid expanded">
+              <span class="sr-only">Kembali ke galeri dari </span>
+              <i class="pin"></i>
+              <span class="preview"><img src="assets/images/cbt-optimal.jpg" alt="Pratinjau CBT Optimal untuk bidan dan perawat" loading="lazy"></span>
+              <span class="caption"><b>CBT Optimal</b><small></small></span>
+            </button>
+            <div class="detail-copy">
+              <span>CBT Optimal</span>
+              <h3 id="title-cbt-optimal" tabindex="-1">Hasil per topik</h3>
+              <p>Calon bidan dan perawat mengikuti simulasi dengan batas waktu. Laporan per kompetensi menunjukkan topik yang perlu mereka pelajari lagi.</p>
+              <div class="tech-list"><span class="scrap">TypeScript</span><span class="scrap">Go Fiber</span><span class="scrap">PostgreSQL</span></div>
+              <div class="detail-links">
+                <button type="button" class="yellow-button scrap next">Berikutnya</button>
+                <a href="https://www.cbtoptimal.com/" target="_blank" rel="noopener noreferrer">Buka situs ↗</a>
+                <button type="button" class="zoom zoom-icon" aria-haspopup="dialog" aria-label="Lihat gambar proyek" title="Lihat gambar proyek">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>
+                </button>
+              </div>
+              <a class="project-movie" href="assets/videos/cbt-optimal.mp4" download="cbt-optimal.mp4" data-description="Lihat pilihan latihan, navigasi soal, hasil ujian, dan pembahasan video.">Unduh video <span>1:21</span></a>
+            </div>
+          </article>
+          <article class="project-detail" id="karya-presensi-klinik" aria-labelledby="title-presensi-klinik"
+            data-name="Presensi Webinar Klinik UKOM" data-owner="Klinik UKOM" data-tag="Satu kode untuk masuk" data-type="Klinik" data-card-src="assets/images/presensi-klinik-kartu.jpg">
+            <button type="button" class="polaroid expanded">
+              <span class="sr-only">Kembali ke galeri dari </span>
+              <i class="pin"></i>
+              <span class="preview"><img src="assets/images/presensi-klinik.jpg" alt="Formulir kode webinar mahasiswa Klinik UKOM" loading="lazy"></span>
+              <span class="caption"><b>Presensi</b><small></small></span>
+            </button>
+            <div class="detail-copy">
+              <span>Webinar Klinik UKOM</span>
+              <h3 id="title-presensi-klinik" tabindex="-1">Kode presensi</h3>
+              <p>Dosen dan mahasiswa memilih jenis webinar keperawatan, lalu memasukkan kode acara. Setelah kode cocok, mereka bisa mengisi presensi dan mengunduh sertifikat.</p>
+              <div class="tech-list"><span class="scrap">React</span><span class="scrap">Go Fiber</span><span class="scrap">PDF</span></div>
+              <div class="detail-links">
+                <button type="button" class="yellow-button scrap next">Berikutnya</button>
+                <a href="https://cbt.klinikukom.id/sertifikat/d/keperawatan" target="_blank" rel="noopener noreferrer">Buka situs ↗</a>
+                <button type="button" class="zoom zoom-icon" aria-haspopup="dialog" aria-label="Lihat gambar proyek" title="Lihat gambar proyek">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>
+                </button>
+              </div>
+              <a class="project-movie" href="assets/videos/presensi-klinik.mp4" download="presensi-klinik.mp4" data-description="Masukkan kode webinar, isi presensi, lalu unduh sertifikat PDF.">Unduh video <span>0:33</span></a>
+            </div>
+          </article>
+          <article class="project-detail" id="karya-lms" aria-labelledby="title-lms"
+            data-name="LMS Optimal" data-owner="Optimal Untuk Negeri" data-tag="Dari kelas ke kuis" data-type="Kelas">
+            <button type="button" class="polaroid expanded">
+              <span class="sr-only">Kembali ke galeri dari </span>
+              <i class="pin"></i>
+              <span class="preview"><img class="lms-screen" src="assets/images/lms.png" alt="Halaman Kursus Saya di LMS Optimal dengan materi bimbingan UKOM dan latihan OSCE" loading="lazy"></span>
+              <span class="caption"><b>LMS Optimal</b><small></small></span>
+            </button>
+            <div class="detail-copy">
+              <span>Learning Management System</span>
+              <h3 id="title-lms" tabindex="-1">Kelas daring</h3>
+              <p>Peserta memilih kelas, menonton materi, dan mengerjakan kuis. Pengajar mengatur urutan pelajaran, sedangkan admin mengelola pendaftaran dan pembayaran.</p>
+              <div class="tech-list"><span class="scrap">React</span><span class="scrap">Go Fiber</span><span class="scrap">PostgreSQL</span></div>
+              <div class="detail-links">
+                <button type="button" class="yellow-button scrap next">Berikutnya</button>
+                <button type="button" class="zoom" aria-haspopup="dialog">Perbesar ↗</button>
+              </div>
+            </div>
+          </article>
+          <article class="project-detail" id="karya-presensi-optimal" aria-labelledby="title-presensi-optimal"
+            data-name="Absensi Webinar Optimal" data-owner="Optimal Untuk Negeri" data-tag="Hadir, lalu unduh" data-type="Optimal" data-card-src="assets/images/presensi-optimal-kartu.jpg">
+            <button type="button" class="polaroid expanded">
+              <span class="sr-only">Kembali ke galeri dari </span>
+              <i class="pin"></i>
+              <span class="preview"><img src="assets/images/presensi-optimal.jpg" alt="Pratinjau Absensi Webinar Optimal" loading="lazy"></span>
+              <span class="caption"><b>Webinar</b><small></small></span>
+            </button>
+            <div class="detail-copy">
+              <span>Absensi Webinar Optimal</span>
+              <h3 id="title-presensi-optimal" tabindex="-1">Sertifikat otomatis</h3>
+              <p>Panitia menyusun formulir sesuai kebutuhan acara. Setelah peserta mengisi presensi, sistem membuat sertifikat PDF dan menyimpan salinannya di Google Drive.</p>
+              <div class="tech-list"><span class="scrap">React</span><span class="scrap">Go Fiber</span><span class="scrap">PostgreSQL</span></div>
+              <div class="detail-links">
+                <button type="button" class="yellow-button scrap next">Berikutnya</button>
+                <button type="button" class="zoom" aria-haspopup="dialog">Perbesar ↗</button>
+              </div>
+            </div>
+          </article>
+          <article class="project-detail" id="karya-penerbit" aria-labelledby="title-penerbit"
+            data-name="Optimal Penerbit" data-owner="Optimal Untuk Negeri" data-tag="Dari ide jadi buku" data-type="Optimal" data-card-src="assets/images/penerbit-kartu.jpg">
+            <button type="button" class="polaroid expanded">
+              <span class="sr-only">Kembali ke galeri dari </span>
+              <i class="pin"></i>
+              <span class="preview"><img src="assets/images/penerbit.jpg" alt="Pratinjau Optimal Penerbit" loading="lazy"></span>
+              <span class="caption"><b>Penerbit</b><small></small></span>
+            </button>
+            <div class="detail-copy">
+              <span>Optimal Penerbit</span>
+              <h3 id="title-penerbit" tabindex="-1">Terbitkan karya</h3>
+              <p>Penulis memilih layanan penerbitan buku ber-ISBN, konsultasi ISSN, atau pengurusan hak cipta. Mereka bisa mengajukan pesanan dan memantau statusnya dari dasbor.</p>
+              <div class="tech-list"><span class="scrap">TypeScript</span><span class="scrap">Go Gin</span><span class="scrap">PostgreSQL</span></div>
+              <div class="detail-links">
+                <button type="button" class="yellow-button scrap next">Berikutnya</button>
+                <button type="button" class="zoom" aria-haspopup="dialog">Lihat gambar ↗</button>
+              </div>
+              <a class="project-movie" href="assets/videos/optimal-penerbit.mp4" download="optimal-penerbit.mp4" data-description="Lihat pilihan penerbitan buku, publikasi jurnal, dan pendaftaran hak cipta.">Unduh video <span>0:48</span></a>
+            </div>
+          </article>
+          <article class="project-detail" id="karya-buku" aria-labelledby="title-buku"
+            data-name="Nuansa Fajar Cemerlang" data-owner="Nuansa Fajar Cemerlang" data-tag="Temukan bacaanmu" data-type="Buku" data-card-src="assets/images/buku-kartu.jpg">
+            <button type="button" class="polaroid expanded">
+              <span class="sr-only">Kembali ke galeri dari </span>
+              <i class="pin"></i>
+              <span class="preview"><img src="assets/images/buku.jpg" alt="Pratinjau Nuansa Fajar Cemerlang" loading="lazy"></span>
+              <span class="caption"><b>Nuansa Fajar</b><small></small></span>
+            </button>
+            <div class="detail-copy">
+              <span>Katalog penerbit</span>
+              <h3 id="title-buku" tabindex="-1">Cari buku, pilih toko</h3>
+              <p>Pembaca dapat menelusuri katalog dan melihat informasi buku sebelum memilih toko. Saya menghubungkan katalog penerbit dengan Shopee dan Tokopedia.</p>
+              <div class="tech-list"><span class="scrap">React</span><span class="scrap">Go</span><span class="scrap">MySQL</span></div>
+              <div class="detail-links">
+                <button type="button" class="yellow-button scrap next">Berikutnya</button>
+                <a href="https://nuansafajarcemerlang.com/" target="_blank" rel="noopener noreferrer">Buka situs ↗</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-detail" id="karya-tickitz" aria-labelledby="title-tickitz"
+            data-name="Tickitz Cinema" data-owner="Koda Tech Academy" data-tag="Pilih kursimu" data-type="Bioskop" data-card-src="assets/images/tickitz-kartu.jpg">
+            <button type="button" class="polaroid expanded">
+              <span class="sr-only">Kembali ke galeri dari </span>
+              <i class="pin"></i>
+              <span class="preview"><img src="assets/images/tickitz.jpg" alt="Pratinjau Tickitz Cinema" loading="lazy"></span>
+              <span class="caption"><b>Tickitz</b><small></small></span>
+            </button>
+            <div class="detail-copy">
+              <span>Tiket bioskop</span>
+              <h3 id="title-tickitz" tabindex="-1">Pilih film dan kursi</h3>
+              <p>Dalam simulasi ini, penonton memilih film, jam tayang, dan kursi. Saya memakai Redux untuk menyimpan pilihan mereka hingga tahap pembayaran.</p>
+              <div class="tech-list"><span class="scrap">React</span><span class="scrap">Redux</span><span class="scrap">Go</span><a href="https://github.com/Anggiprayoga28/Tickitz-cinema-react" class="github-stamp scrap" target="_blank" rel="noopener noreferrer" aria-label="Kode sumber Tickitz di GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a></div>
+              <div class="detail-links">
+                <button type="button" class="yellow-button scrap next">Berikutnya</button>
+                <a href="https://tickitz-cinema-react.vercel.app/" target="_blank" rel="noopener noreferrer">Buka situs ↗</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-detail" id="karya-wazwez" aria-labelledby="title-wazwez"
+            data-name="Wazwez" data-owner="Koda Tech Academy" data-tag="Susun harimu" data-type="To-do">
+            <button type="button" class="polaroid expanded">
+              <span class="sr-only">Kembali ke galeri dari </span>
+              <i class="pin"></i>
+              <span class="preview"><img src="assets/images/wazwez.jpg" alt="Pratinjau Wazwez" loading="lazy"></span>
+              <span class="caption"><b>Wazwez</b><small></small></span>
+            </button>
+            <div class="detail-copy">
+              <span>Pengelola tugas</span>
+              <h3 id="title-wazwez" tabindex="-1">Atur tugas harian</h3>
+              <p>Saya membuat daftar tugas dengan nama, deskripsi, dan tenggat. Pengguna bisa mengurutkan tugas berdasarkan waktu dan memisahkan yang sudah selesai.</p>
+              <div class="tech-list"><span class="scrap">JavaScript</span><span class="scrap">Tailwind</span><span class="scrap">jQuery</span><a href="https://github.com/Anggiprayoga28/Koda-B4-HTML" class="github-stamp scrap" target="_blank" rel="noopener noreferrer" aria-label="Kode sumber Wazwez di GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a></div>
+              <div class="detail-links">
+                <button type="button" class="yellow-button scrap next">Berikutnya</button>
+                <button type="button" class="zoom" aria-haspopup="dialog">Perbesar ↗</button>
+              </div>
+            </div>
+          </article>
+          <button class="gallery-back" type="button">← Kembali ke galeri</button>
+        </div>
+      </section>
+      <section id="kontak" class="contact sheet" aria-labelledby="contact-title">
+        <div class="note web-note reveal">
+          <i class="pin" id="contact-pin"></i>
+          <svg viewBox="0 0 44 39" class="doodle" aria-hidden="true"><path d="M2 3h40v33H2ZM2 12h40M8 7h.1m5 0h.1m5 0h.1M12 24l6 6 14-13"/></svg>
+          Website
+        </div>
+        <div class="note app-note reveal"><i class="tape"></i>
+          <svg viewBox="0 0 46 36" class="doodle" aria-hidden="true"><path d="M13 6 2 18l11 12M28 2 17 34M33 6l11 12-11 13"/></svg>
+          Web app
+        </div>
+        <svg viewBox="0 0 500 120" class="contact-arrows doodle" aria-hidden="true">
+          <path d="M3 12Q90 -2 116 80M95 61l22 21 10-26M391 84q28-70 106-61M475 9l22 14-25 14"/>
+        </svg>
+        <div class="invite scrap reveal" style="--delay:.2s">
+          <svg class="swash" viewBox="0 0 205 38" aria-hidden="true"><path d="M4 26Q65 4 174 6L58 33 200 14"/></svg>
+          <h2 id="contact-title"><span>Ada ide</span><span><mark>proyek</mark><b>?<svg aria-hidden="true"><use href="#accent"/></svg></b></span></h2>
+        </div>
+        <a class="dm reveal" href="https://www.linkedin.com/in/anggi-prayoga/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/images/avatar.jpg" width="460" height="460" alt="" loading="lazy">
+          <svg aria-hidden="true"><use href="#envelope"/></svg>
+          DM<br>open<span class="sr-only"> · Kirim pesan kepada Anggi di LinkedIn</span>
+        </a>
+        <a class="email ink-link scrap reveal" href="mailto:anggiprayoga930@gmail.com"><svg aria-hidden="true"><use href="#envelope"/></svg>anggiprayoga930@gmail.com</a>
+        <p class="talk reveal">Yuk, ngobrol dulu.<svg aria-hidden="true"><use href="#underline"/></svg></p>
+        <a class="yellow-button scrap see-work reveal" href="#projek">Lihat karya</a>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="rip"></div>
+    <div class="foot-row">
+      <small>© Anggi Prayoga</small>
+      <div class="socials">
+        <a href="https://github.com/Anggiprayoga28" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a>
+        <a href="https://www.linkedin.com/in/anggi-prayoga/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#linkedin"/></svg></a>
+        <a href="mailto:anggiprayoga930@gmail.com" aria-label="Kirim email"><svg aria-hidden="true"><use href="#envelope"/></svg></a>
+      </div>
+      <small>Jakarta, ID</small>
+    </div>
+  </footer>
+  <dialog id="letter-reader" aria-labelledby="reader-name">
+    <form method="dialog"><button type="submit" aria-label="Tutup rekomendasi" autofocus>×</button></form>
+    <p class="reader-source"><svg aria-hidden="true"><use href="#linkedin"/></svg>Rekomendasi LinkedIn</p>
+    <h2 id="reader-name">Rekomendasi</h2>
+    <div class="reader-info"></div>
+    <div class="reader-text" role="region" aria-label="Isi rekomendasi" tabindex="0"></div>
+    <div class="reader-controls">
+      <button type="button" data-read="-1" aria-label="Baca rekomendasi sebelumnya">← <span>Sebelumnya</span></button>
+      <span class="reader-count" aria-hidden="true"></span>
+      <button type="button" data-read="1" aria-label="Baca rekomendasi berikutnya"><span>Berikutnya</span> →</button>
+    </div>
+    <span class="sr-only" role="status"></span>
+  </dialog>
+  <dialog id="optimal-record" aria-labelledby="optimal-heading">
+    <div class="record-heading">
+      <form method="dialog"><button type="submit" aria-label="Tutup pengalaman di Optimal">×</button></form>
+      <h2 id="optimal-heading">PT Optimal Untuk Negeri</h2>
+      <p>Software Engineer <span>·</span> Jan 2026 – sekarang</p>
+    </div>
+    <div class="record-tabs" role="tablist" aria-label="Kontribusi di Optimal">
+      <button type="button" role="tab" id="built-tab" aria-controls="built-work" aria-selected="true" autofocus>Dari awal <span>5</span></button>
+      <button type="button" role="tab" id="team-tab" aria-controls="team-work" aria-selected="false" tabindex="-1">Tim CBT <span>2</span></button>
+      <button type="button" role="tab" id="release-tab" aria-controls="release-work" aria-selected="false" tabindex="-1">Rilis</button>
+    </div>
+    <section class="record-page" role="tabpanel" id="built-work" aria-labelledby="built-tab" tabindex="0">
+      <p class="record-note">Lima aplikasi yang saya bangun dari awal</p>
+      <ol>
+        <li>
+          <h3>Pendaftaran webinar dan sertifikat</h3>
+          <ul>
+            <li>Membangun satu sistem untuk portal Optimal dan Klinik UKOM. Setelah peserta mengisi presensi, sistem menerbitkan sertifikat PDF secara otomatis. Admin mengelola acara sesuai divisi dan hak aksesnya.</li>
+            <li>Menerapkan pembatasan permintaan dan melakukan uji beban dengan simulasi <strong>1.000 pendaftaran serentak</strong> menggunakan Node.js. Menjadwalkan pencadangan ke Google Drive menggunakan rclone dan cron.</li>
+          </ul>
+          <p class="record-stack">React 19 · Tailwind CSS · Go Fiber v3 · GORM · PostgreSQL · gofpdf · react-pdf</p>
+          <div class="record-links">
+            <a href="#karya-presensi-optimal">Webinar Optimal</a>
+            <a href="#karya-presensi-klinik">Webinar Klinik UKOM</a>
+          </div>
+        </li>
+        <li>
+          <h3>Katalog buku dan layanan penerbitan</h3>
+          <ul>
+            <li>Menghubungkan katalog Penerbit Nuansa Fajar Cemerlang ke Shopee dan Tokopedia. Admin dapat menambah dan memperbarui data buku dan layanan melalui REST API dengan autentikasi JWT.</li>
+            <li>Menulis skrip migrasi SQL untuk setiap versi, membuat image Docker dalam beberapa tahap, dan mengatur Nginx sebagai reverse proxy dengan SSL.</li>
+          </ul>
+          <p class="record-stack">React 19 · Go Fiber v2 · MySQL 8.0 · Docker · Nginx</p>
+          <div class="record-links"><a href="#karya-buku">Nuansa Fajar Cemerlang</a></div>
+        </li>
+        <li>
+          <h3>LMS Optimal</h3>
+          <ul>
+            <li>Merancang alur untuk mahasiswa, dosen, dan admin. Mahasiswa bisa mendaftar ke kelas, menonton materi di pemutar video khusus, mengikuti kelas langsung, mengerjakan kuis dan latihan, serta berdiskusi di forum.</li>
+            <li>Membuat editor materi dengan React Quill untuk dosen. Menambahkan fitur pengelolaan langganan, pembayaran, voucer, laporan Excel, dan log audit untuk admin.</li>
+          </ul>
+          <p class="record-stack">React 19 · TanStack Query · Framer Motion · GSAP · Recharts · Go Fiber v3 · PostgreSQL · Redis · Apache Kafka · Cloudinary · Supabase</p>
+          <div class="record-links"><a href="#karya-lms">Lihat LMS Optimal</a></div>
+        </li>
+        <li>
+          <h3>Company Profile Optimal</h3>
+          <ul>
+            <li>Membuat simulator CBT di browser, API pengelolaan calon pelanggan, dan tur kampus 3D interaktif. Model kampus dibuat secara prosedural lalu dioptimalkan dengan gltfpack.</li>
+            <li>Mengotomatiskan pembuatan metadata tiap halaman, JSON-LD, sitemap.xml, dan robots.txt saat proses build agar mesin pencari dapat mengindeks situs.</li>
+          </ul>
+          <p class="record-stack">React 19 · Vite · Tailwind CSS · Three.js · GSAP · Lenis · Go Fiber v2</p>
+          <div class="record-links"><a href="#karya-optimal">Lihat profil perusahaan</a></div>
+        </li>
+        <li>
+          <h3>Sistem OBE dan akreditasi LAM-PTKes</h3>
+          <ul>
+            <li>Menghubungkan kurikulum, pemetaan CPL dan CPMK, Rencana Pembelajaran Semester (RPS), serta rubrik penilaian dengan akses berbasis peran.</li>
+            <li>Menghitung ketercapaian CPL dari nilai yang dimasukkan secara massal dan menandai mahasiswa yang perlu pendampingan.</li>
+            <li>Membangun bank bukti dan modul audit SPMI. Tim akreditasi dapat menyusun narasi Laporan Evaluasi Diri (LED) dan mengekspor laporan yang terisi dari data sistem.</li>
+          </ul>
+          <p class="record-stack">React 19 · Recharts · Go Fiber v2 · GORM · PostgreSQL · SQLite · JWT</p>
+        </li>
+      </ol>
+    </section>
+    <section class="record-page" role="tabpanel" id="team-work" aria-labelledby="team-tab" tabindex="0" hidden>
+      <p class="record-note">Fitur dan perbaikan yang saya kerjakan bersama tim</p>
+      <ol start="6">
+        <li>
+          <h3>CBT Klinik UKOM</h3>
+          <ul>
+            <li>Mengembangkan Klinik Runner, Memory Match, dan simulasi prosedur klinis Praktik Nakes. Menambahkan dompet koin, misi tryout harian, serta bank soal permainan untuk admin.</li>
+            <li>Mengintegrasikan AI Tutor berbasis Gemini. Saya membatasi permintaan per pengguna, memperketat aturan CORS, dan memindahkan kunci API ke header. Koin hanya dipotong setelah jawaban tersimpan.</li>
+            <li>Menambahkan kalkulator ujian, sertifikat PDF dengan posisi, huruf, dan warna yang dapat diatur, serta papan peringkat bulanan yang dikelola admin.</li>
+            <li>Menghapus data ganda dari daftar institusi, lalu menyiapkan migrasi SQL untuk <strong>751 institusi</strong> dan <strong>300+ soal UKOM Kebidanan</strong> beserta pembahasannya.</li>
+            <li>Memulihkan akses tryout selama paket aktif dan menyembunyikan riwayat paket kedaluwarsa. Admin bisa melihat soal yang pernah dipakai dan menyunting tryout meski paketnya sudah dihapus.</li>
+            <li>Memperbaiki ekspor transaksi ke Excel, pemuatan PDF, dan tata letak di ponsel. Mempercepat pemuatan sampul buku.</li>
+          </ul>
+          <p class="record-stack">React 19 · TypeScript · Three.js · Canvas · Go Fiber · PostgreSQL · Redis · Gemini</p>
+          <div class="record-links"><a href="#karya-cbt-klinik">Lihat CBT Klinik UKOM</a></div>
+        </li>
+        <li>
+          <h3>CBT Bidan dan Perawat</h3>
+          <ul>
+            <li>Menambahkan empat jenis paket ujian, yaitu latihan individu, UTS, UAS, dan tryout. Menyediakan soal jawaban singkat serta penilaian esai berbantuan AI.</li>
+            <li>Mengembangkan Kapsul Pop, Medical Wordle, Snake &amp; Ladder, misi harian, dompet koin, dan AI Tutor. Memisahkan halaman artikel dan buku agar materi lebih mudah ditemukan.</li>
+            <li>Membuat kalkulator yang bisa digeser di komputer maupun ponsel dan menyesuaikan cara membaca ekspresi matematika agar sesuai dengan Content Security Policy (CSP).</li>
+            <li>Memperbaiki respons API agar peserta bisa membuka menu sesuai paket yang dibeli dan menampilkan pratinjau sertifikat PDF di browser ponsel.</li>
+          </ul>
+          <p class="record-stack">React 19 · TypeScript · Go Fiber · PostgreSQL · Redis · Gemini</p>
+          <div class="record-links"><a href="#karya-cbt-optimal">Lihat CBT Optimal</a></div>
+        </li>
+      </ol>
+    </section>
+    <section class="record-page" role="tabpanel" id="release-work" aria-labelledby="release-tab" tabindex="0" hidden>
+      <p class="record-note">Dari perubahan kode sampai rilis ke pengguna</p>
+      <ol>
+        <li>
+          <h3>Arsitektur dan basis data</h3>
+          <p>Saya merancang API, menyiapkan migrasi basis data berversi, dan memakai Docker Compose untuk menjalankan antarmuka, layanan Go, dan basis data di lingkungan terpisah.</p>
+        </li>
+        <li>
+          <h3>Pengujian dan rilis</h3>
+          <p>Saya mengotomatiskan proses build dan rilis ke lingkungan staging yang terisolasi dengan GitLab CI/CD. Sebelum aplikasi masuk ke produksi, pipeline memeriksa versi skema basis data dan menunggu persetujuan manual.</p>
+        </li>
+        <li>
+          <h3>Operasional VPS Linux</h3>
+          <p>Saya mengelola deployment melalui SSH dan skrip shell, mengatur Nginx sebagai reverse proxy, memasang SSL, serta menjadwalkan pencadangan data webinar.</p>
+        </li>
+      </ol>
+    </section>
+  </dialog>
+  <dialog id="directory" aria-labelledby="directory-title">
+    <form method="dialog"><button type="submit" aria-label="Tutup daftar projek" autofocus>×</button></form>
+    <h2 id="directory-title">Semua <em>projek</em></h2>
+    <ol></ol>
+  </dialog>
+  <dialog id="project-viewer" aria-labelledby="viewer-title">
+    <form method="dialog"><button type="submit" aria-label="Tutup pratinjau" autofocus>×</button></form>
+    <h2 id="viewer-title">Pratinjau</h2>
+    <div></div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,98 @@
+/* All content remains visible if JavaScript is off or movement is reduced. */
+@media (prefers-reduced-motion:no-preference) {
+  .intro .opening {
+    position:fixed; inset:0 0 -4vh; z-index:11; display:grid; place-items:center;
+    background:var(--blue); color:white; clip-path:polygon(0 0,100% 0,100% 99%,91% 98%,81% 99%,64% 98%,56% 99.7%,37% 97.5%,24% 98.8%,8% 97.8%,0 98.6%);
+    transition:transform .52s cubic-bezier(.76,0,.24,1);
+  }
+  .opening.lift { transform:translateY(-102%) }
+  .opening-group { display:grid; justify-items:center; width:clamp(76px,12vw,180px); margin-top:-5vh }
+  .opening-mark { width:100%; aspect-ratio:1; isolation:isolate; position:relative; filter:drop-shadow(2px 6px 8px #14101f35) }
+  .opening-mark::before { --base:var(--yellow); animation:spin-paper .65s var(--curve) both }
+  .opening-mark .scrap {
+    width:100%; height:100%; display:grid; place-items:center; color:#100d0e;
+    animation:turn .48s var(--curve) both;
+  }
+  .opening-mark .scrap svg { width:64%; height:71%; animation:mark-in .49s .12s var(--curve) both }
+  .opening .rays { position:absolute; top:-19%; left:101%; width:29%; height:28%; color:var(--yellow); rotate:-18deg; animation:stamp .3s .55s var(--bounce) both }
+  .progress { position:relative; padding:.45em; font:600 clamp(14px,2vw,26px)/1 var(--type); margin-top:.95em; text-align:center }
+  .progress::before { content:""; position:absolute; left:0; bottom:.1em; height:.16em; background:var(--yellow); width:var(--done,0%); border-radius:55%; rotate:-3deg }
+  .arrive .masthead { animation:unfold .33s 1.36s var(--curve) backwards }
+  .arrive .tile { animation:stick .43s calc(1.56s + var(--n) * .053s) var(--bounce) backwards }
+  .arrive .greeting { animation:write .53s 1.97s ease-out backwards }
+  .arrive .piece-1,.arrive .piece-2 { animation:stamp .32s 1.96s var(--bounce) backwards }
+  .arrive .piece-2 { animation-delay:2.15s }
+  .arrive #first-pin { animation:stamp .3s 2.06s var(--bounce) backwards }
+  .arrive .name-art .clip { animation:stick .37s 2.56s var(--bounce) backwards }
+  .arrive #blue-string { animation:thread 1.28s 2.1s var(--curve) backwards }
+  .arrive .sun { animation:stamp .58s 2s var(--bounce) backwards }
+  .arrive .portrait-wrap { animation:fly-in .78s 1.92s var(--bounce) backwards }
+  .arrive .role { animation:stamp .46s 2.4s var(--bounce) backwards }
+  .arrive .portrait-art .spark { animation:stamp .32s 2.72s var(--bounce) backwards }
+  .arrive .portrait-art .spark.small { animation-delay:2.86s }
+  .arrive .orbit path,.arrive .location-arrow path { animation:ink-in .78s 2.48s ease-out backwards }
+  .arrive .plane { animation:fly .93s 2.12s var(--curve) backwards }
+  .arrive .dashes { animation:write .71s 2.17s linear backwards }
+  .arrive .location-arrow path { animation-delay:2.74s }
+  .arrive .location { animation:write .56s 3.03s ease-out backwards }
+  .arrive .scroll-link { animation:unfold .42s 3.02s var(--curve) backwards }
+  .scroll-link svg { animation:down 2.1s infinite ease-in-out }
+  .plane { transform-origin:85% 50%; animation:glide 4.6s infinite ease-in-out }
+  .enhanced .reveal:not(.shown):not(:focus-within) { opacity:0 }
+  .reveal.shown { animation:unfold .58s var(--delay,0s) var(--curve) backwards }
+  :is(.note,.main-print,.photo,.sql,.cards li,.stack-title strong,.dm,.step,.see-work).shown {
+    animation:stick .55s var(--delay,0s) var(--bounce) backwards;
+  }
+  .main-print.shown figcaption,.stack-title .script.shown,.process-heading.shown h2 { animation:write .74s var(--delay,0s) var(--curve) backwards }
+  .photo.shown .pin,.note.shown .pin { animation:stamp .32s calc(var(--delay,0s) + .18s) var(--bounce) backwards }
+  .reveal.shown .doodle path,.step.shown .drawing path { animation:ink-in .82s calc(var(--delay,0s) + .13s) var(--curve) backwards }
+  .invite.shown h2 span { animation:unfold .55s .22s var(--curve) backwards }
+  .invite.shown h2 span+span { animation-delay:.38s }
+  .project-detail:not([hidden]) .polaroid { animation:stick .45s var(--curve) backwards }
+  .project-detail:not([hidden]) .detail-copy { animation:unfold .42s .13s var(--curve) backwards }
+  dialog[open] { animation:stick .32s var(--curve) }
+  .player[aria-pressed=true] .vinyl { animation:spin 2.9s linear infinite }
+  .player[aria-pressed=true] .wave i { animation-name:beat; animation-timing-function:ease; animation-duration:var(--beat); animation-iteration-count:infinite; animation-direction:alternate }
+  .player[aria-pressed=true] .wave i:nth-child(3n+1) { background:var(--blue) }
+}
+@keyframes turn { from { rotate:-12deg } to { rotate:3deg } }
+@keyframes spin-paper { from { rotate:5deg } to { rotate:-12deg } }
+@keyframes mark-in { from { clip-path:inset(100% 0 0); translate:0 35% } to { clip-path:inset(0) } }
+@keyframes stick { from { opacity:0; transform:scale(.35) rotate(-12deg) translateY(25%) } }
+@keyframes stamp { from { opacity:0; scale:.15 } }
+@keyframes unfold { from { opacity:0; translate:0 1.42rem } }
+@keyframes write { from { clip-path:inset(-50% 105% -70% -15%) } to { clip-path:inset(-50% -20% -70% -15%) } }
+@keyframes thread { from { stroke-dashoffset:1; opacity:.25 } }
+@keyframes ink-in { from { stroke-dasharray:var(--trace,1500); stroke-dashoffset:var(--trace,1500) } to { stroke-dasharray:var(--trace,1500); stroke-dashoffset:0 } }
+@keyframes fly-in { from { opacity:0; translate:90% 0; rotate:15deg } }
+@keyframes fly {
+  0% { opacity:0; transform:translate(-128px,-8px) rotate(34deg) }
+  35% { opacity:1; transform:translate(-83px,11px) rotate(27deg) }
+  54% { transform:translate(-70px,0) rotate(-54deg) }
+  76% { transform:translate(-42px,9px) rotate(20deg) }
+  100% { transform:translate(0,0) }
+}
+@keyframes glide { 50% { transform:translate(3px,-4px) rotate(4deg) } }
+@keyframes down { 50% { transform:translateY(21%) } }
+@keyframes spin { to { rotate:360deg } }
+@keyframes beat { from { height:19% } to { height:98% } }
+
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto }
+  *,*::before,*::after { transition:none !important; animation:none !important }
+  .player[aria-pressed=true] .wave i { height:65%; background:var(--blue) }
+}
+
+
+/* A pin must be measured at its final location, even during its entrance. */
+.measuring :is(.reveal,.expanded,.pin) { transform:none !important; translate:none !important }
+
+@media (prefers-reduced-motion:no-preference) and (min-width:721px) {
+  .bio-text.shown p { animation:unfold .44s .86s var(--curve) backwards }
+  .bio-text.shown .bio-buttons:not(:focus-within) { animation:unfold .4s 1.2s var(--curve) backwards }
+  .bio-aside.shown .player-wrap:not(:focus-within) { animation:stick .44s 1.73s var(--bounce) backwards }
+  .step.shown h3,.step.shown p { animation:unfold .4s calc(var(--delay) + .39s) var(--curve) backwards }
+  .step.shown p { animation-delay:calc(var(--delay) + .6s) }
+  .enhanced:has(.tech-sign.shown) #short-string { animation:thread .82s .85s ease-in-out backwards }
+  .enhanced:has(.p5.shown) #career-string { animation:thread .93s 1.45s var(--curve) backwards }
+}
